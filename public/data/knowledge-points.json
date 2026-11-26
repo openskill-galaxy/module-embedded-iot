@@ -50,13 +50,19 @@
       "IoT"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-embedded-iot-q-2",
+      "mod-embedded-iot-q-12"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "GPIO",
     "summary": "通用IO",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-embedded-iot-q-2",
+      "mod-embedded-iot-q-12"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# GPIO\n\n通用IO",
@@ -71,13 +77,17 @@
       "IoT"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-embedded-iot-q-4"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "定时器",
     "summary": "时序控制",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-embedded-iot-q-4"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 定时器\n\n时序控制",
@@ -92,13 +102,17 @@
       "IoT"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-embedded-iot-q-4"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "PWM",
     "summary": "脉宽调制",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-embedded-iot-q-4"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# PWM\n\n脉宽调制",
@@ -113,13 +127,19 @@
       "IoT"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-embedded-iot-q-5",
+      "mod-embedded-iot-q-18"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "中断",
     "summary": "事件响应",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-embedded-iot-q-5",
+      "mod-embedded-iot-q-18"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 中断\n\n事件响应",
@@ -134,13 +154,17 @@
       "IoT"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-embedded-iot-q-3"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "UART",
     "summary": "串口通信",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-embedded-iot-q-3"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# UART\n\n串口通信",
@@ -155,13 +179,21 @@
       "IoT"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-embedded-iot-q-6",
+      "mod-embedded-iot-q-7",
+      "mod-embedded-iot-q-19"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "I2C",
     "summary": "同步通信",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-embedded-iot-q-6",
+      "mod-embedded-iot-q-7",
+      "mod-embedded-iot-q-19"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I2C\n\n同步通信",
@@ -176,13 +208,17 @@
       "IoT"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-embedded-iot-q-7"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "SPI",
     "summary": "串行外设",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-embedded-iot-q-7"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SPI\n\n串行外设",
@@ -197,13 +233,19 @@
       "IoT"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-embedded-iot-q-8",
+      "mod-embedded-iot-q-21"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "ADC",
     "summary": "模数转换",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-embedded-iot-q-8",
+      "mod-embedded-iot-q-21"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# ADC\n\n模数转换",
@@ -239,13 +281,19 @@
       "IoT"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-embedded-iot-q-9",
+      "mod-embedded-iot-q-14"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "RTOS",
     "summary": "实时系统",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-embedded-iot-q-9",
+      "mod-embedded-iot-q-14"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# RTOS\n\n实时系统",
@@ -260,13 +308,19 @@
       "IoT"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-embedded-iot-q-10",
+      "mod-embedded-iot-q-17"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "MQTT",
     "summary": "物联网协议",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-embedded-iot-q-10",
+      "mod-embedded-iot-q-17"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# MQTT\n\n物联网协议",
@@ -281,13 +335,17 @@
       "IoT"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-embedded-iot-q-23"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "DMA",
     "summary": "直接存储",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-embedded-iot-q-23"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# DMA\n\n直接存储",
@@ -302,13 +360,17 @@
       "IoT"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-embedded-iot-q-13"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "看门狗",
     "summary": "系统复位",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-embedded-iot-q-13"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 看门狗\n\n系统复位",
@@ -333,7 +395,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念16\n\nIoT概念",
-    "slug": "iot概念16"
+    "slug": "iot概念16",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0017",
@@ -354,7 +417,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念17\n\nIoT概念",
-    "slug": "iot概念17"
+    "slug": "iot概念17",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0018",
@@ -375,7 +439,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念18\n\nIoT概念",
-    "slug": "iot概念18"
+    "slug": "iot概念18",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0019",
@@ -396,7 +461,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念19\n\nIoT概念",
-    "slug": "iot概念19"
+    "slug": "iot概念19",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0020",
@@ -417,7 +483,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念20\n\nIoT概念",
-    "slug": "iot概念20"
+    "slug": "iot概念20",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0021",
@@ -438,7 +505,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念21\n\nIoT概念",
-    "slug": "iot概念21"
+    "slug": "iot概念21",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0022",
@@ -459,7 +527,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念22\n\nIoT概念",
-    "slug": "iot概念22"
+    "slug": "iot概念22",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0023",
@@ -480,7 +549,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念23\n\nIoT概念",
-    "slug": "iot概念23"
+    "slug": "iot概念23",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0024",
@@ -501,7 +571,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念24\n\nIoT概念",
-    "slug": "iot概念24"
+    "slug": "iot概念24",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0025",
@@ -522,7 +593,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念25\n\nIoT概念",
-    "slug": "iot概念25"
+    "slug": "iot概念25",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0026",
@@ -543,7 +615,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念26\n\nIoT概念",
-    "slug": "iot概念26"
+    "slug": "iot概念26",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0027",
@@ -564,7 +637,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念27\n\nIoT概念",
-    "slug": "iot概念27"
+    "slug": "iot概念27",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0028",
@@ -585,7 +659,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念28\n\nIoT概念",
-    "slug": "iot概念28"
+    "slug": "iot概念28",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0029",
@@ -606,7 +681,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念29\n\nIoT概念",
-    "slug": "iot概念29"
+    "slug": "iot概念29",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0030",
@@ -627,7 +703,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念30\n\nIoT概念",
-    "slug": "iot概念30"
+    "slug": "iot概念30",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0031",
@@ -648,7 +725,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念31\n\nIoT概念",
-    "slug": "iot概念31"
+    "slug": "iot概念31",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0032",
@@ -669,7 +747,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念32\n\nIoT概念",
-    "slug": "iot概念32"
+    "slug": "iot概念32",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0033",
@@ -690,7 +769,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念33\n\nIoT概念",
-    "slug": "iot概念33"
+    "slug": "iot概念33",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0034",
@@ -711,7 +791,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念34\n\nIoT概念",
-    "slug": "iot概念34"
+    "slug": "iot概念34",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0035",
@@ -732,7 +813,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念35\n\nIoT概念",
-    "slug": "iot概念35"
+    "slug": "iot概念35",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0036",
@@ -753,7 +835,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念36\n\nIoT概念",
-    "slug": "iot概念36"
+    "slug": "iot概念36",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0037",
@@ -774,7 +857,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念37\n\nIoT概念",
-    "slug": "iot概念37"
+    "slug": "iot概念37",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0038",
@@ -795,7 +879,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念38\n\nIoT概念",
-    "slug": "iot概念38"
+    "slug": "iot概念38",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0039",
@@ -816,7 +901,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念39\n\nIoT概念",
-    "slug": "iot概念39"
+    "slug": "iot概念39",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0040",
@@ -837,7 +923,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念40\n\nIoT概念",
-    "slug": "iot概念40"
+    "slug": "iot概念40",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0041",
@@ -858,7 +945,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念41\n\nIoT概念",
-    "slug": "iot概念41"
+    "slug": "iot概念41",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0042",
@@ -879,7 +967,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念42\n\nIoT概念",
-    "slug": "iot概念42"
+    "slug": "iot概念42",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0043",
@@ -900,7 +989,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念43\n\nIoT概念",
-    "slug": "iot概念43"
+    "slug": "iot概念43",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0044",
@@ -921,7 +1011,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念44\n\nIoT概念",
-    "slug": "iot概念44"
+    "slug": "iot概念44",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0045",
@@ -942,7 +1033,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念45\n\nIoT概念",
-    "slug": "iot概念45"
+    "slug": "iot概念45",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0046",
@@ -963,7 +1055,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念46\n\nIoT概念",
-    "slug": "iot概念46"
+    "slug": "iot概念46",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0047",
@@ -984,7 +1077,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念47\n\nIoT概念",
-    "slug": "iot概念47"
+    "slug": "iot概念47",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0048",
@@ -1005,7 +1099,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念48\n\nIoT概念",
-    "slug": "iot概念48"
+    "slug": "iot概念48",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0049",
@@ -1026,7 +1121,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念49\n\nIoT概念",
-    "slug": "iot概念49"
+    "slug": "iot概念49",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0050",
@@ -1047,7 +1143,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念50\n\nIoT概念",
-    "slug": "iot概念50"
+    "slug": "iot概念50",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0051",
@@ -1068,7 +1165,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念51\n\nIoT概念",
-    "slug": "iot概念51"
+    "slug": "iot概念51",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0052",
@@ -1089,7 +1187,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念52\n\nIoT概念",
-    "slug": "iot概念52"
+    "slug": "iot概念52",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0053",
@@ -1110,7 +1209,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念53\n\nIoT概念",
-    "slug": "iot概念53"
+    "slug": "iot概念53",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0054",
@@ -1131,7 +1231,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念54\n\nIoT概念",
-    "slug": "iot概念54"
+    "slug": "iot概念54",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0055",
@@ -1152,7 +1253,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念55\n\nIoT概念",
-    "slug": "iot概念55"
+    "slug": "iot概念55",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0056",
@@ -1173,7 +1275,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念56\n\nIoT概念",
-    "slug": "iot概念56"
+    "slug": "iot概念56",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0057",
@@ -1194,7 +1297,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念57\n\nIoT概念",
-    "slug": "iot概念57"
+    "slug": "iot概念57",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0058",
@@ -1215,7 +1319,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念58\n\nIoT概念",
-    "slug": "iot概念58"
+    "slug": "iot概念58",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0059",
@@ -1236,7 +1341,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念59\n\nIoT概念",
-    "slug": "iot概念59"
+    "slug": "iot概念59",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0060",
@@ -1257,7 +1363,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念60\n\nIoT概念",
-    "slug": "iot概念60"
+    "slug": "iot概念60",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0061",
@@ -1278,7 +1385,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念61\n\nIoT概念",
-    "slug": "iot概念61"
+    "slug": "iot概念61",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0062",
@@ -1299,7 +1407,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念62\n\nIoT概念",
-    "slug": "iot概念62"
+    "slug": "iot概念62",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0063",
@@ -1320,7 +1429,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念63\n\nIoT概念",
-    "slug": "iot概念63"
+    "slug": "iot概念63",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0064",
@@ -1341,7 +1451,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念64\n\nIoT概念",
-    "slug": "iot概念64"
+    "slug": "iot概念64",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0065",
@@ -1362,7 +1473,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念65\n\nIoT概念",
-    "slug": "iot概念65"
+    "slug": "iot概念65",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0066",
@@ -1383,7 +1495,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念66\n\nIoT概念",
-    "slug": "iot概念66"
+    "slug": "iot概念66",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0067",
@@ -1404,7 +1517,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念67\n\nIoT概念",
-    "slug": "iot概念67"
+    "slug": "iot概念67",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0068",
@@ -1425,7 +1539,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念68\n\nIoT概念",
-    "slug": "iot概念68"
+    "slug": "iot概念68",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0069",
@@ -1446,7 +1561,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念69\n\nIoT概念",
-    "slug": "iot概念69"
+    "slug": "iot概念69",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0070",
@@ -1467,7 +1583,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念70\n\nIoT概念",
-    "slug": "iot概念70"
+    "slug": "iot概念70",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0071",
@@ -1488,7 +1605,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念71\n\nIoT概念",
-    "slug": "iot概念71"
+    "slug": "iot概念71",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0072",
@@ -1509,7 +1627,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念72\n\nIoT概念",
-    "slug": "iot概念72"
+    "slug": "iot概念72",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0073",
@@ -1530,7 +1649,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念73\n\nIoT概念",
-    "slug": "iot概念73"
+    "slug": "iot概念73",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0074",
@@ -1551,7 +1671,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念74\n\nIoT概念",
-    "slug": "iot概念74"
+    "slug": "iot概念74",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0075",
@@ -1572,7 +1693,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念75\n\nIoT概念",
-    "slug": "iot概念75"
+    "slug": "iot概念75",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0076",
@@ -1593,7 +1715,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念76\n\nIoT概念",
-    "slug": "iot概念76"
+    "slug": "iot概念76",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0077",
@@ -1614,7 +1737,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念77\n\nIoT概念",
-    "slug": "iot概念77"
+    "slug": "iot概念77",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0078",
@@ -1635,7 +1759,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念78\n\nIoT概念",
-    "slug": "iot概念78"
+    "slug": "iot概念78",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0079",
@@ -1656,7 +1781,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念79\n\nIoT概念",
-    "slug": "iot概念79"
+    "slug": "iot概念79",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0080",
@@ -1677,7 +1803,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念80\n\nIoT概念",
-    "slug": "iot概念80"
+    "slug": "iot概念80",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0081",
@@ -1698,7 +1825,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念81\n\nIoT概念",
-    "slug": "iot概念81"
+    "slug": "iot概念81",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0082",
@@ -1719,7 +1847,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念82\n\nIoT概念",
-    "slug": "iot概念82"
+    "slug": "iot概念82",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0083",
@@ -1740,7 +1869,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念83\n\nIoT概念",
-    "slug": "iot概念83"
+    "slug": "iot概念83",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0084",
@@ -1761,7 +1891,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念84\n\nIoT概念",
-    "slug": "iot概念84"
+    "slug": "iot概念84",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0085",
@@ -1782,7 +1913,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念85\n\nIoT概念",
-    "slug": "iot概念85"
+    "slug": "iot概念85",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0086",
@@ -1803,7 +1935,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念86\n\nIoT概念",
-    "slug": "iot概念86"
+    "slug": "iot概念86",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0087",
@@ -1824,7 +1957,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念87\n\nIoT概念",
-    "slug": "iot概念87"
+    "slug": "iot概念87",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0088",
@@ -1845,7 +1979,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念88\n\nIoT概念",
-    "slug": "iot概念88"
+    "slug": "iot概念88",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0089",
@@ -1866,7 +2001,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念89\n\nIoT概念",
-    "slug": "iot概念89"
+    "slug": "iot概念89",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0090",
@@ -1887,7 +2023,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念90\n\nIoT概念",
-    "slug": "iot概念90"
+    "slug": "iot概念90",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0091",
@@ -1908,7 +2045,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念91\n\nIoT概念",
-    "slug": "iot概念91"
+    "slug": "iot概念91",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0092",
@@ -1929,7 +2067,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念92\n\nIoT概念",
-    "slug": "iot概念92"
+    "slug": "iot概念92",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0093",
@@ -1950,7 +2089,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念93\n\nIoT概念",
-    "slug": "iot概念93"
+    "slug": "iot概念93",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0094",
@@ -1971,7 +2111,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念94\n\nIoT概念",
-    "slug": "iot概念94"
+    "slug": "iot概念94",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0095",
@@ -1992,7 +2133,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念95\n\nIoT概念",
-    "slug": "iot概念95"
+    "slug": "iot概念95",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0096",
@@ -2013,7 +2155,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念96\n\nIoT概念",
-    "slug": "iot概念96"
+    "slug": "iot概念96",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0097",
@@ -2034,7 +2177,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念97\n\nIoT概念",
-    "slug": "iot概念97"
+    "slug": "iot概念97",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0098",
@@ -2055,7 +2199,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念98\n\nIoT概念",
-    "slug": "iot概念98"
+    "slug": "iot概念98",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0099",
@@ -2076,7 +2221,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念99\n\nIoT概念",
-    "slug": "iot概念99"
+    "slug": "iot概念99",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0100",
@@ -2097,7 +2243,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念100\n\nIoT概念",
-    "slug": "iot概念100"
+    "slug": "iot概念100",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0101",
@@ -2118,7 +2265,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念101\n\nIoT概念",
-    "slug": "iot概念101"
+    "slug": "iot概念101",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0102",
@@ -2139,7 +2287,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念102\n\nIoT概念",
-    "slug": "iot概念102"
+    "slug": "iot概念102",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0103",
@@ -2160,7 +2309,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念103\n\nIoT概念",
-    "slug": "iot概念103"
+    "slug": "iot概念103",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0104",
@@ -2181,7 +2331,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念104\n\nIoT概念",
-    "slug": "iot概念104"
+    "slug": "iot概念104",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0105",
@@ -2202,7 +2353,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念105\n\nIoT概念",
-    "slug": "iot概念105"
+    "slug": "iot概念105",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0106",
@@ -2223,7 +2375,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念106\n\nIoT概念",
-    "slug": "iot概念106"
+    "slug": "iot概念106",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0107",
@@ -2244,7 +2397,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念107\n\nIoT概念",
-    "slug": "iot概念107"
+    "slug": "iot概念107",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0108",
@@ -2265,7 +2419,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念108\n\nIoT概念",
-    "slug": "iot概念108"
+    "slug": "iot概念108",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0109",
@@ -2286,7 +2441,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念109\n\nIoT概念",
-    "slug": "iot概念109"
+    "slug": "iot概念109",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0110",
@@ -2307,7 +2463,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念110\n\nIoT概念",
-    "slug": "iot概念110"
+    "slug": "iot概念110",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0111",
@@ -2328,7 +2485,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念111\n\nIoT概念",
-    "slug": "iot概念111"
+    "slug": "iot概念111",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0112",
@@ -2349,7 +2507,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念112\n\nIoT概念",
-    "slug": "iot概念112"
+    "slug": "iot概念112",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0113",
@@ -2370,7 +2529,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念113\n\nIoT概念",
-    "slug": "iot概念113"
+    "slug": "iot概念113",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0114",
@@ -2391,7 +2551,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念114\n\nIoT概念",
-    "slug": "iot概念114"
+    "slug": "iot概念114",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0115",
@@ -2412,7 +2573,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念115\n\nIoT概念",
-    "slug": "iot概念115"
+    "slug": "iot概念115",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0116",
@@ -2433,7 +2595,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念116\n\nIoT概念",
-    "slug": "iot概念116"
+    "slug": "iot概念116",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0117",
@@ -2454,7 +2617,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念117\n\nIoT概念",
-    "slug": "iot概念117"
+    "slug": "iot概念117",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0118",
@@ -2475,7 +2639,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念118\n\nIoT概念",
-    "slug": "iot概念118"
+    "slug": "iot概念118",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0119",
@@ -2496,7 +2661,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念119\n\nIoT概念",
-    "slug": "iot概念119"
+    "slug": "iot概念119",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0120",
@@ -2517,7 +2683,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念120\n\nIoT概念",
-    "slug": "iot概念120"
+    "slug": "iot概念120",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0121",
@@ -2538,7 +2705,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念121\n\nIoT概念",
-    "slug": "iot概念121"
+    "slug": "iot概念121",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0122",
@@ -2559,7 +2727,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念122\n\nIoT概念",
-    "slug": "iot概念122"
+    "slug": "iot概念122",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0123",
@@ -2580,7 +2749,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念123\n\nIoT概念",
-    "slug": "iot概念123"
+    "slug": "iot概念123",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0124",
@@ -2601,7 +2771,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念124\n\nIoT概念",
-    "slug": "iot概念124"
+    "slug": "iot概念124",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0125",
@@ -2622,7 +2793,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念125\n\nIoT概念",
-    "slug": "iot概念125"
+    "slug": "iot概念125",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0126",
@@ -2643,7 +2815,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念126\n\nIoT概念",
-    "slug": "iot概念126"
+    "slug": "iot概念126",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0127",
@@ -2664,7 +2837,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念127\n\nIoT概念",
-    "slug": "iot概念127"
+    "slug": "iot概念127",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0128",
@@ -2685,7 +2859,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念128\n\nIoT概念",
-    "slug": "iot概念128"
+    "slug": "iot概念128",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0129",
@@ -2706,7 +2881,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念129\n\nIoT概念",
-    "slug": "iot概念129"
+    "slug": "iot概念129",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0130",
@@ -2727,7 +2903,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念130\n\nIoT概念",
-    "slug": "iot概念130"
+    "slug": "iot概念130",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0131",
@@ -2748,7 +2925,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念131\n\nIoT概念",
-    "slug": "iot概念131"
+    "slug": "iot概念131",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0132",
@@ -2769,7 +2947,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念132\n\nIoT概念",
-    "slug": "iot概念132"
+    "slug": "iot概念132",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0133",
@@ -2790,7 +2969,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念133\n\nIoT概念",
-    "slug": "iot概念133"
+    "slug": "iot概念133",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0134",
@@ -2811,7 +2991,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念134\n\nIoT概念",
-    "slug": "iot概念134"
+    "slug": "iot概念134",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0135",
@@ -2832,7 +3013,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念135\n\nIoT概念",
-    "slug": "iot概念135"
+    "slug": "iot概念135",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0136",
@@ -2853,7 +3035,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念136\n\nIoT概念",
-    "slug": "iot概念136"
+    "slug": "iot概念136",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0137",
@@ -2874,7 +3057,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念137\n\nIoT概念",
-    "slug": "iot概念137"
+    "slug": "iot概念137",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0138",
@@ -2895,7 +3079,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念138\n\nIoT概念",
-    "slug": "iot概念138"
+    "slug": "iot概念138",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0139",
@@ -2916,7 +3101,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念139\n\nIoT概念",
-    "slug": "iot概念139"
+    "slug": "iot概念139",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0140",
@@ -2937,7 +3123,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念140\n\nIoT概念",
-    "slug": "iot概念140"
+    "slug": "iot概念140",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0141",
@@ -2958,7 +3145,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念141\n\nIoT概念",
-    "slug": "iot概念141"
+    "slug": "iot概念141",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0142",
@@ -2979,7 +3167,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念142\n\nIoT概念",
-    "slug": "iot概念142"
+    "slug": "iot概念142",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0143",
@@ -3000,7 +3189,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念143\n\nIoT概念",
-    "slug": "iot概念143"
+    "slug": "iot概念143",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0144",
@@ -3021,7 +3211,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念144\n\nIoT概念",
-    "slug": "iot概念144"
+    "slug": "iot概念144",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0145",
@@ -3042,7 +3233,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念145\n\nIoT概念",
-    "slug": "iot概念145"
+    "slug": "iot概念145",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0146",
@@ -3063,7 +3255,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念146\n\nIoT概念",
-    "slug": "iot概念146"
+    "slug": "iot概念146",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0147",
@@ -3084,7 +3277,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念147\n\nIoT概念",
-    "slug": "iot概念147"
+    "slug": "iot概念147",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0148",
@@ -3105,7 +3299,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念148\n\nIoT概念",
-    "slug": "iot概念148"
+    "slug": "iot概念148",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0149",
@@ -3126,7 +3321,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念149\n\nIoT概念",
-    "slug": "iot概念149"
+    "slug": "iot概念149",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0150",
@@ -3147,7 +3343,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念150\n\nIoT概念",
-    "slug": "iot概念150"
+    "slug": "iot概念150",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0151",
@@ -3168,7 +3365,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念151\n\nIoT概念",
-    "slug": "iot概念151"
+    "slug": "iot概念151",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0152",
@@ -3189,7 +3387,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念152\n\nIoT概念",
-    "slug": "iot概念152"
+    "slug": "iot概念152",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0153",
@@ -3210,7 +3409,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念153\n\nIoT概念",
-    "slug": "iot概念153"
+    "slug": "iot概念153",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0154",
@@ -3231,7 +3431,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念154\n\nIoT概念",
-    "slug": "iot概念154"
+    "slug": "iot概念154",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0155",
@@ -3252,7 +3453,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念155\n\nIoT概念",
-    "slug": "iot概念155"
+    "slug": "iot概念155",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0156",
@@ -3273,7 +3475,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念156\n\nIoT概念",
-    "slug": "iot概念156"
+    "slug": "iot概念156",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0157",
@@ -3294,7 +3497,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念157\n\nIoT概念",
-    "slug": "iot概念157"
+    "slug": "iot概念157",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0158",
@@ -3315,7 +3519,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念158\n\nIoT概念",
-    "slug": "iot概念158"
+    "slug": "iot概念158",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0159",
@@ -3336,7 +3541,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念159\n\nIoT概念",
-    "slug": "iot概念159"
+    "slug": "iot概念159",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0160",
@@ -3357,7 +3563,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念160\n\nIoT概念",
-    "slug": "iot概念160"
+    "slug": "iot概念160",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0161",
@@ -3378,7 +3585,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念161\n\nIoT概念",
-    "slug": "iot概念161"
+    "slug": "iot概念161",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0162",
@@ -3399,7 +3607,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念162\n\nIoT概念",
-    "slug": "iot概念162"
+    "slug": "iot概念162",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0163",
@@ -3420,7 +3629,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念163\n\nIoT概念",
-    "slug": "iot概念163"
+    "slug": "iot概念163",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0164",
@@ -3441,7 +3651,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念164\n\nIoT概念",
-    "slug": "iot概念164"
+    "slug": "iot概念164",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0165",
@@ -3462,7 +3673,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念165\n\nIoT概念",
-    "slug": "iot概念165"
+    "slug": "iot概念165",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0166",
@@ -3483,7 +3695,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念166\n\nIoT概念",
-    "slug": "iot概念166"
+    "slug": "iot概念166",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0167",
@@ -3504,7 +3717,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念167\n\nIoT概念",
-    "slug": "iot概念167"
+    "slug": "iot概念167",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0168",
@@ -3525,7 +3739,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念168\n\nIoT概念",
-    "slug": "iot概念168"
+    "slug": "iot概念168",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0169",
@@ -3546,7 +3761,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念169\n\nIoT概念",
-    "slug": "iot概念169"
+    "slug": "iot概念169",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0170",
@@ -3567,7 +3783,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念170\n\nIoT概念",
-    "slug": "iot概念170"
+    "slug": "iot概念170",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0171",
@@ -3588,7 +3805,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念171\n\nIoT概念",
-    "slug": "iot概念171"
+    "slug": "iot概念171",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0172",
@@ -3609,7 +3827,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念172\n\nIoT概念",
-    "slug": "iot概念172"
+    "slug": "iot概念172",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0173",
@@ -3630,7 +3849,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念173\n\nIoT概念",
-    "slug": "iot概念173"
+    "slug": "iot概念173",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0174",
@@ -3651,7 +3871,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念174\n\nIoT概念",
-    "slug": "iot概念174"
+    "slug": "iot概念174",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0175",
@@ -3672,7 +3893,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念175\n\nIoT概念",
-    "slug": "iot概念175"
+    "slug": "iot概念175",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0176",
@@ -3693,7 +3915,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念176\n\nIoT概念",
-    "slug": "iot概念176"
+    "slug": "iot概念176",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0177",
@@ -3714,7 +3937,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念177\n\nIoT概念",
-    "slug": "iot概念177"
+    "slug": "iot概念177",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0178",
@@ -3735,7 +3959,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念178\n\nIoT概念",
-    "slug": "iot概念178"
+    "slug": "iot概念178",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0179",
@@ -3756,7 +3981,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念179\n\nIoT概念",
-    "slug": "iot概念179"
+    "slug": "iot概念179",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0180",
@@ -3777,7 +4003,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念180\n\nIoT概念",
-    "slug": "iot概念180"
+    "slug": "iot概念180",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0181",
@@ -3798,7 +4025,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念181\n\nIoT概念",
-    "slug": "iot概念181"
+    "slug": "iot概念181",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0182",
@@ -3819,7 +4047,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念182\n\nIoT概念",
-    "slug": "iot概念182"
+    "slug": "iot概念182",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0183",
@@ -3840,7 +4069,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念183\n\nIoT概念",
-    "slug": "iot概念183"
+    "slug": "iot概念183",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0184",
@@ -3861,7 +4091,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念184\n\nIoT概念",
-    "slug": "iot概念184"
+    "slug": "iot概念184",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0185",
@@ -3882,7 +4113,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念185\n\nIoT概念",
-    "slug": "iot概念185"
+    "slug": "iot概念185",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0186",
@@ -3903,7 +4135,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念186\n\nIoT概念",
-    "slug": "iot概念186"
+    "slug": "iot概念186",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0187",
@@ -3924,7 +4157,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念187\n\nIoT概念",
-    "slug": "iot概念187"
+    "slug": "iot概念187",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0188",
@@ -3945,7 +4179,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念188\n\nIoT概念",
-    "slug": "iot概念188"
+    "slug": "iot概念188",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0189",
@@ -3966,7 +4201,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念189\n\nIoT概念",
-    "slug": "iot概念189"
+    "slug": "iot概念189",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0190",
@@ -3987,7 +4223,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念190\n\nIoT概念",
-    "slug": "iot概念190"
+    "slug": "iot概念190",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0191",
@@ -4008,7 +4245,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念191\n\nIoT概念",
-    "slug": "iot概念191"
+    "slug": "iot概念191",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0192",
@@ -4029,7 +4267,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念192\n\nIoT概念",
-    "slug": "iot概念192"
+    "slug": "iot概念192",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0193",
@@ -4050,7 +4289,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念193\n\nIoT概念",
-    "slug": "iot概念193"
+    "slug": "iot概念193",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0194",
@@ -4071,7 +4311,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念194\n\nIoT概念",
-    "slug": "iot概念194"
+    "slug": "iot概念194",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0195",
@@ -4092,7 +4333,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念195\n\nIoT概念",
-    "slug": "iot概念195"
+    "slug": "iot概念195",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0196",
@@ -4113,7 +4355,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念196\n\nIoT概念",
-    "slug": "iot概念196"
+    "slug": "iot概念196",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0197",
@@ -4134,7 +4377,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念197\n\nIoT概念",
-    "slug": "iot概念197"
+    "slug": "iot概念197",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0198",
@@ -4155,7 +4399,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念198\n\nIoT概念",
-    "slug": "iot概念198"
+    "slug": "iot概念198",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0199",
@@ -4176,7 +4421,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念199\n\nIoT概念",
-    "slug": "iot概念199"
+    "slug": "iot概念199",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0200",
@@ -4197,7 +4443,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念200\n\nIoT概念",
-    "slug": "iot概念200"
+    "slug": "iot概念200",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0201",
@@ -4218,7 +4465,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念201\n\nIoT概念",
-    "slug": "iot概念201"
+    "slug": "iot概念201",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0202",
@@ -4239,7 +4487,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念202\n\nIoT概念",
-    "slug": "iot概念202"
+    "slug": "iot概念202",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0203",
@@ -4260,7 +4509,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念203\n\nIoT概念",
-    "slug": "iot概念203"
+    "slug": "iot概念203",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0204",
@@ -4281,7 +4531,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念204\n\nIoT概念",
-    "slug": "iot概念204"
+    "slug": "iot概念204",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0205",
@@ -4302,7 +4553,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念205\n\nIoT概念",
-    "slug": "iot概念205"
+    "slug": "iot概念205",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0206",
@@ -4323,7 +4575,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念206\n\nIoT概念",
-    "slug": "iot概念206"
+    "slug": "iot概念206",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0207",
@@ -4344,7 +4597,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念207\n\nIoT概念",
-    "slug": "iot概念207"
+    "slug": "iot概念207",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0208",
@@ -4365,7 +4619,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念208\n\nIoT概念",
-    "slug": "iot概念208"
+    "slug": "iot概念208",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0209",
@@ -4386,7 +4641,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念209\n\nIoT概念",
-    "slug": "iot概念209"
+    "slug": "iot概念209",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0210",
@@ -4407,7 +4663,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念210\n\nIoT概念",
-    "slug": "iot概念210"
+    "slug": "iot概念210",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0211",
@@ -4428,7 +4685,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念211\n\nIoT概念",
-    "slug": "iot概念211"
+    "slug": "iot概念211",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0212",
@@ -4449,7 +4707,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念212\n\nIoT概念",
-    "slug": "iot概念212"
+    "slug": "iot概念212",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0213",
@@ -4470,7 +4729,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念213\n\nIoT概念",
-    "slug": "iot概念213"
+    "slug": "iot概念213",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0214",
@@ -4491,7 +4751,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念214\n\nIoT概念",
-    "slug": "iot概念214"
+    "slug": "iot概念214",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0215",
@@ -4512,7 +4773,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念215\n\nIoT概念",
-    "slug": "iot概念215"
+    "slug": "iot概念215",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0216",
@@ -4533,7 +4795,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念216\n\nIoT概念",
-    "slug": "iot概念216"
+    "slug": "iot概念216",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0217",
@@ -4554,7 +4817,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念217\n\nIoT概念",
-    "slug": "iot概念217"
+    "slug": "iot概念217",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0218",
@@ -4575,7 +4839,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念218\n\nIoT概念",
-    "slug": "iot概念218"
+    "slug": "iot概念218",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0219",
@@ -4596,7 +4861,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念219\n\nIoT概念",
-    "slug": "iot概念219"
+    "slug": "iot概念219",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0220",
@@ -4617,7 +4883,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念220\n\nIoT概念",
-    "slug": "iot概念220"
+    "slug": "iot概念220",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0221",
@@ -4638,7 +4905,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念221\n\nIoT概念",
-    "slug": "iot概念221"
+    "slug": "iot概念221",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0222",
@@ -4659,7 +4927,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念222\n\nIoT概念",
-    "slug": "iot概念222"
+    "slug": "iot概念222",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0223",
@@ -4680,7 +4949,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念223\n\nIoT概念",
-    "slug": "iot概念223"
+    "slug": "iot概念223",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0224",
@@ -4701,7 +4971,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念224\n\nIoT概念",
-    "slug": "iot概念224"
+    "slug": "iot概念224",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0225",
@@ -4722,7 +4993,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念225\n\nIoT概念",
-    "slug": "iot概念225"
+    "slug": "iot概念225",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0226",
@@ -4743,7 +5015,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念226\n\nIoT概念",
-    "slug": "iot概念226"
+    "slug": "iot概念226",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0227",
@@ -4764,7 +5037,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念227\n\nIoT概念",
-    "slug": "iot概念227"
+    "slug": "iot概念227",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0228",
@@ -4785,7 +5059,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念228\n\nIoT概念",
-    "slug": "iot概念228"
+    "slug": "iot概念228",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0229",
@@ -4806,7 +5081,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念229\n\nIoT概念",
-    "slug": "iot概念229"
+    "slug": "iot概念229",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0230",
@@ -4827,7 +5103,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念230\n\nIoT概念",
-    "slug": "iot概念230"
+    "slug": "iot概念230",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0231",
@@ -4848,7 +5125,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念231\n\nIoT概念",
-    "slug": "iot概念231"
+    "slug": "iot概念231",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0232",
@@ -4869,7 +5147,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念232\n\nIoT概念",
-    "slug": "iot概念232"
+    "slug": "iot概念232",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0233",
@@ -4890,7 +5169,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念233\n\nIoT概念",
-    "slug": "iot概念233"
+    "slug": "iot概念233",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0234",
@@ -4911,7 +5191,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念234\n\nIoT概念",
-    "slug": "iot概念234"
+    "slug": "iot概念234",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0235",
@@ -4932,7 +5213,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念235\n\nIoT概念",
-    "slug": "iot概念235"
+    "slug": "iot概念235",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0236",
@@ -4953,7 +5235,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念236\n\nIoT概念",
-    "slug": "iot概念236"
+    "slug": "iot概念236",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0237",
@@ -4974,7 +5257,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念237\n\nIoT概念",
-    "slug": "iot概念237"
+    "slug": "iot概念237",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0238",
@@ -4995,7 +5279,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念238\n\nIoT概念",
-    "slug": "iot概念238"
+    "slug": "iot概念238",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0239",
@@ -5016,7 +5301,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念239\n\nIoT概念",
-    "slug": "iot概念239"
+    "slug": "iot概念239",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0240",
@@ -5037,7 +5323,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念240\n\nIoT概念",
-    "slug": "iot概念240"
+    "slug": "iot概念240",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0241",
@@ -5058,7 +5345,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念241\n\nIoT概念",
-    "slug": "iot概念241"
+    "slug": "iot概念241",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0242",
@@ -5079,7 +5367,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念242\n\nIoT概念",
-    "slug": "iot概念242"
+    "slug": "iot概念242",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0243",
@@ -5100,7 +5389,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念243\n\nIoT概念",
-    "slug": "iot概念243"
+    "slug": "iot概念243",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0244",
@@ -5121,7 +5411,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念244\n\nIoT概念",
-    "slug": "iot概念244"
+    "slug": "iot概念244",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0245",
@@ -5142,7 +5433,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念245\n\nIoT概念",
-    "slug": "iot概念245"
+    "slug": "iot概念245",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0246",
@@ -5163,7 +5455,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念246\n\nIoT概念",
-    "slug": "iot概念246"
+    "slug": "iot概念246",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0247",
@@ -5184,7 +5477,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念247\n\nIoT概念",
-    "slug": "iot概念247"
+    "slug": "iot概念247",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0248",
@@ -5205,7 +5499,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念248\n\nIoT概念",
-    "slug": "iot概念248"
+    "slug": "iot概念248",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0249",
@@ -5226,7 +5521,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念249\n\nIoT概念",
-    "slug": "iot概念249"
+    "slug": "iot概念249",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0250",
@@ -5247,7 +5543,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念250\n\nIoT概念",
-    "slug": "iot概念250"
+    "slug": "iot概念250",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0251",
@@ -5268,7 +5565,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念251\n\nIoT概念",
-    "slug": "iot概念251"
+    "slug": "iot概念251",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0252",
@@ -5289,7 +5587,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念252\n\nIoT概念",
-    "slug": "iot概念252"
+    "slug": "iot概念252",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0253",
@@ -5310,7 +5609,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念253\n\nIoT概念",
-    "slug": "iot概念253"
+    "slug": "iot概念253",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0254",
@@ -5331,7 +5631,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念254\n\nIoT概念",
-    "slug": "iot概念254"
+    "slug": "iot概念254",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0255",
@@ -5352,7 +5653,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念255\n\nIoT概念",
-    "slug": "iot概念255"
+    "slug": "iot概念255",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0256",
@@ -5373,7 +5675,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念256\n\nIoT概念",
-    "slug": "iot概念256"
+    "slug": "iot概念256",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0257",
@@ -5394,7 +5697,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念257\n\nIoT概念",
-    "slug": "iot概念257"
+    "slug": "iot概念257",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0258",
@@ -5415,7 +5719,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念258\n\nIoT概念",
-    "slug": "iot概念258"
+    "slug": "iot概念258",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0259",
@@ -5436,7 +5741,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念259\n\nIoT概念",
-    "slug": "iot概念259"
+    "slug": "iot概念259",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0260",
@@ -5457,7 +5763,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念260\n\nIoT概念",
-    "slug": "iot概念260"
+    "slug": "iot概念260",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0261",
@@ -5478,7 +5785,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念261\n\nIoT概念",
-    "slug": "iot概念261"
+    "slug": "iot概念261",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0262",
@@ -5499,7 +5807,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念262\n\nIoT概念",
-    "slug": "iot概念262"
+    "slug": "iot概念262",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0263",
@@ -5520,7 +5829,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念263\n\nIoT概念",
-    "slug": "iot概念263"
+    "slug": "iot概念263",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0264",
@@ -5541,7 +5851,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念264\n\nIoT概念",
-    "slug": "iot概念264"
+    "slug": "iot概念264",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0265",
@@ -5562,7 +5873,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念265\n\nIoT概念",
-    "slug": "iot概念265"
+    "slug": "iot概念265",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0266",
@@ -5583,7 +5895,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念266\n\nIoT概念",
-    "slug": "iot概念266"
+    "slug": "iot概念266",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0267",
@@ -5604,7 +5917,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念267\n\nIoT概念",
-    "slug": "iot概念267"
+    "slug": "iot概念267",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0268",
@@ -5625,7 +5939,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念268\n\nIoT概念",
-    "slug": "iot概念268"
+    "slug": "iot概念268",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0269",
@@ -5646,7 +5961,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念269\n\nIoT概念",
-    "slug": "iot概念269"
+    "slug": "iot概念269",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0270",
@@ -5667,7 +5983,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念270\n\nIoT概念",
-    "slug": "iot概念270"
+    "slug": "iot概念270",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0271",
@@ -5688,7 +6005,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念271\n\nIoT概念",
-    "slug": "iot概念271"
+    "slug": "iot概念271",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0272",
@@ -5709,7 +6027,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念272\n\nIoT概念",
-    "slug": "iot概念272"
+    "slug": "iot概念272",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0273",
@@ -5730,7 +6049,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念273\n\nIoT概念",
-    "slug": "iot概念273"
+    "slug": "iot概念273",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0274",
@@ -5751,7 +6071,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念274\n\nIoT概念",
-    "slug": "iot概念274"
+    "slug": "iot概念274",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0275",
@@ -5772,7 +6093,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念275\n\nIoT概念",
-    "slug": "iot概念275"
+    "slug": "iot概念275",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0276",
@@ -5793,7 +6115,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念276\n\nIoT概念",
-    "slug": "iot概念276"
+    "slug": "iot概念276",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0277",
@@ -5814,7 +6137,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念277\n\nIoT概念",
-    "slug": "iot概念277"
+    "slug": "iot概念277",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0278",
@@ -5835,7 +6159,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念278\n\nIoT概念",
-    "slug": "iot概念278"
+    "slug": "iot概念278",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0279",
@@ -5856,7 +6181,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念279\n\nIoT概念",
-    "slug": "iot概念279"
+    "slug": "iot概念279",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0280",
@@ -5877,7 +6203,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念280\n\nIoT概念",
-    "slug": "iot概念280"
+    "slug": "iot概念280",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0281",
@@ -5898,7 +6225,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念281\n\nIoT概念",
-    "slug": "iot概念281"
+    "slug": "iot概念281",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0282",
@@ -5919,7 +6247,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念282\n\nIoT概念",
-    "slug": "iot概念282"
+    "slug": "iot概念282",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0283",
@@ -5940,7 +6269,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念283\n\nIoT概念",
-    "slug": "iot概念283"
+    "slug": "iot概念283",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0284",
@@ -5961,7 +6291,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念284\n\nIoT概念",
-    "slug": "iot概念284"
+    "slug": "iot概念284",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0285",
@@ -5982,7 +6313,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念285\n\nIoT概念",
-    "slug": "iot概念285"
+    "slug": "iot概念285",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0286",
@@ -6003,7 +6335,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念286\n\nIoT概念",
-    "slug": "iot概念286"
+    "slug": "iot概念286",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0287",
@@ -6024,7 +6357,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念287\n\nIoT概念",
-    "slug": "iot概念287"
+    "slug": "iot概念287",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0288",
@@ -6045,7 +6379,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念288\n\nIoT概念",
-    "slug": "iot概念288"
+    "slug": "iot概念288",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0289",
@@ -6066,7 +6401,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念289\n\nIoT概念",
-    "slug": "iot概念289"
+    "slug": "iot概念289",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0290",
@@ -6087,7 +6423,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念290\n\nIoT概念",
-    "slug": "iot概念290"
+    "slug": "iot概念290",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0291",
@@ -6108,7 +6445,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念291\n\nIoT概念",
-    "slug": "iot概念291"
+    "slug": "iot概念291",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0292",
@@ -6129,7 +6467,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念292\n\nIoT概念",
-    "slug": "iot概念292"
+    "slug": "iot概念292",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0293",
@@ -6150,7 +6489,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念293\n\nIoT概念",
-    "slug": "iot概念293"
+    "slug": "iot概念293",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0294",
@@ -6171,7 +6511,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念294\n\nIoT概念",
-    "slug": "iot概念294"
+    "slug": "iot概念294",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0295",
@@ -6192,7 +6533,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念295\n\nIoT概念",
-    "slug": "iot概念295"
+    "slug": "iot概念295",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0296",
@@ -6213,7 +6555,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念296\n\nIoT概念",
-    "slug": "iot概念296"
+    "slug": "iot概念296",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0297",
@@ -6234,7 +6577,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念297\n\nIoT概念",
-    "slug": "iot概念297"
+    "slug": "iot概念297",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0298",
@@ -6255,7 +6599,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念298\n\nIoT概念",
-    "slug": "iot概念298"
+    "slug": "iot概念298",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0299",
@@ -6276,7 +6621,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念299\n\nIoT概念",
-    "slug": "iot概念299"
+    "slug": "iot概念299",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0300",
@@ -6297,7 +6643,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念300\n\nIoT概念",
-    "slug": "iot概念300"
+    "slug": "iot概念300",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0301",
@@ -6318,7 +6665,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念301\n\nIoT概念",
-    "slug": "iot概念301"
+    "slug": "iot概念301",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0302",
@@ -6339,7 +6687,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念302\n\nIoT概念",
-    "slug": "iot概念302"
+    "slug": "iot概念302",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0303",
@@ -6360,7 +6709,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念303\n\nIoT概念",
-    "slug": "iot概念303"
+    "slug": "iot概念303",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0304",
@@ -6381,7 +6731,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念304\n\nIoT概念",
-    "slug": "iot概念304"
+    "slug": "iot概念304",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0305",
@@ -6402,7 +6753,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念305\n\nIoT概念",
-    "slug": "iot概念305"
+    "slug": "iot概念305",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0306",
@@ -6423,7 +6775,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念306\n\nIoT概念",
-    "slug": "iot概念306"
+    "slug": "iot概念306",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0307",
@@ -6444,7 +6797,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念307\n\nIoT概念",
-    "slug": "iot概念307"
+    "slug": "iot概念307",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0308",
@@ -6465,7 +6819,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念308\n\nIoT概念",
-    "slug": "iot概念308"
+    "slug": "iot概念308",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0309",
@@ -6486,7 +6841,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念309\n\nIoT概念",
-    "slug": "iot概念309"
+    "slug": "iot概念309",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0310",
@@ -6507,7 +6863,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念310\n\nIoT概念",
-    "slug": "iot概念310"
+    "slug": "iot概念310",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0311",
@@ -6528,7 +6885,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念311\n\nIoT概念",
-    "slug": "iot概念311"
+    "slug": "iot概念311",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0312",
@@ -6549,7 +6907,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念312\n\nIoT概念",
-    "slug": "iot概念312"
+    "slug": "iot概念312",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0313",
@@ -6570,7 +6929,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念313\n\nIoT概念",
-    "slug": "iot概念313"
+    "slug": "iot概念313",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0314",
@@ -6591,7 +6951,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念314\n\nIoT概念",
-    "slug": "iot概念314"
+    "slug": "iot概念314",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0315",
@@ -6612,7 +6973,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念315\n\nIoT概念",
-    "slug": "iot概念315"
+    "slug": "iot概念315",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0316",
@@ -6633,7 +6995,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念316\n\nIoT概念",
-    "slug": "iot概念316"
+    "slug": "iot概念316",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0317",
@@ -6654,7 +7017,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念317\n\nIoT概念",
-    "slug": "iot概念317"
+    "slug": "iot概念317",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0318",
@@ -6675,7 +7039,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念318\n\nIoT概念",
-    "slug": "iot概念318"
+    "slug": "iot概念318",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0319",
@@ -6696,7 +7061,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念319\n\nIoT概念",
-    "slug": "iot概念319"
+    "slug": "iot概念319",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0320",
@@ -6717,7 +7083,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念320\n\nIoT概念",
-    "slug": "iot概念320"
+    "slug": "iot概念320",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0321",
@@ -6738,7 +7105,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念321\n\nIoT概念",
-    "slug": "iot概念321"
+    "slug": "iot概念321",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0322",
@@ -6759,7 +7127,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念322\n\nIoT概念",
-    "slug": "iot概念322"
+    "slug": "iot概念322",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0323",
@@ -6780,7 +7149,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念323\n\nIoT概念",
-    "slug": "iot概念323"
+    "slug": "iot概念323",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0324",
@@ -6801,7 +7171,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念324\n\nIoT概念",
-    "slug": "iot概念324"
+    "slug": "iot概念324",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0325",
@@ -6822,7 +7193,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念325\n\nIoT概念",
-    "slug": "iot概念325"
+    "slug": "iot概念325",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0326",
@@ -6843,7 +7215,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念326\n\nIoT概念",
-    "slug": "iot概念326"
+    "slug": "iot概念326",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0327",
@@ -6864,7 +7237,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念327\n\nIoT概念",
-    "slug": "iot概念327"
+    "slug": "iot概念327",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0328",
@@ -6885,7 +7259,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念328\n\nIoT概念",
-    "slug": "iot概念328"
+    "slug": "iot概念328",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0329",
@@ -6906,7 +7281,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念329\n\nIoT概念",
-    "slug": "iot概念329"
+    "slug": "iot概念329",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0330",
@@ -6927,7 +7303,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念330\n\nIoT概念",
-    "slug": "iot概念330"
+    "slug": "iot概念330",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0331",
@@ -6948,7 +7325,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念331\n\nIoT概念",
-    "slug": "iot概念331"
+    "slug": "iot概念331",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0332",
@@ -6969,7 +7347,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念332\n\nIoT概念",
-    "slug": "iot概念332"
+    "slug": "iot概念332",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0333",
@@ -6990,7 +7369,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念333\n\nIoT概念",
-    "slug": "iot概念333"
+    "slug": "iot概念333",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0334",
@@ -7011,7 +7391,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念334\n\nIoT概念",
-    "slug": "iot概念334"
+    "slug": "iot概念334",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0335",
@@ -7032,7 +7413,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念335\n\nIoT概念",
-    "slug": "iot概念335"
+    "slug": "iot概念335",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0336",
@@ -7053,7 +7435,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念336\n\nIoT概念",
-    "slug": "iot概念336"
+    "slug": "iot概念336",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0337",
@@ -7074,7 +7457,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念337\n\nIoT概念",
-    "slug": "iot概念337"
+    "slug": "iot概念337",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0338",
@@ -7095,7 +7479,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念338\n\nIoT概念",
-    "slug": "iot概念338"
+    "slug": "iot概念338",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0339",
@@ -7116,7 +7501,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念339\n\nIoT概念",
-    "slug": "iot概念339"
+    "slug": "iot概念339",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0340",
@@ -7137,7 +7523,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念340\n\nIoT概念",
-    "slug": "iot概念340"
+    "slug": "iot概念340",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0341",
@@ -7158,7 +7545,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念341\n\nIoT概念",
-    "slug": "iot概念341"
+    "slug": "iot概念341",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0342",
@@ -7179,7 +7567,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念342\n\nIoT概念",
-    "slug": "iot概念342"
+    "slug": "iot概念342",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0343",
@@ -7200,7 +7589,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念343\n\nIoT概念",
-    "slug": "iot概念343"
+    "slug": "iot概念343",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0344",
@@ -7221,7 +7611,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念344\n\nIoT概念",
-    "slug": "iot概念344"
+    "slug": "iot概念344",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0345",
@@ -7242,7 +7633,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念345\n\nIoT概念",
-    "slug": "iot概念345"
+    "slug": "iot概念345",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0346",
@@ -7263,7 +7655,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念346\n\nIoT概念",
-    "slug": "iot概念346"
+    "slug": "iot概念346",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0347",
@@ -7284,7 +7677,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念347\n\nIoT概念",
-    "slug": "iot概念347"
+    "slug": "iot概念347",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0348",
@@ -7305,7 +7699,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念348\n\nIoT概念",
-    "slug": "iot概念348"
+    "slug": "iot概念348",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0349",
@@ -7326,7 +7721,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念349\n\nIoT概念",
-    "slug": "iot概念349"
+    "slug": "iot概念349",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0350",
@@ -7347,7 +7743,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念350\n\nIoT概念",
-    "slug": "iot概念350"
+    "slug": "iot概念350",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0351",
@@ -7368,7 +7765,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念351\n\nIoT概念",
-    "slug": "iot概念351"
+    "slug": "iot概念351",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0352",
@@ -7389,7 +7787,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念352\n\nIoT概念",
-    "slug": "iot概念352"
+    "slug": "iot概念352",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0353",
@@ -7410,7 +7809,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念353\n\nIoT概念",
-    "slug": "iot概念353"
+    "slug": "iot概念353",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0354",
@@ -7431,7 +7831,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念354\n\nIoT概念",
-    "slug": "iot概念354"
+    "slug": "iot概念354",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0355",
@@ -7452,7 +7853,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念355\n\nIoT概念",
-    "slug": "iot概念355"
+    "slug": "iot概念355",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0356",
@@ -7473,7 +7875,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念356\n\nIoT概念",
-    "slug": "iot概念356"
+    "slug": "iot概念356",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0357",
@@ -7494,7 +7897,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念357\n\nIoT概念",
-    "slug": "iot概念357"
+    "slug": "iot概念357",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0358",
@@ -7515,7 +7919,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念358\n\nIoT概念",
-    "slug": "iot概念358"
+    "slug": "iot概念358",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0359",
@@ -7536,7 +7941,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念359\n\nIoT概念",
-    "slug": "iot概念359"
+    "slug": "iot概念359",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0360",
@@ -7557,7 +7963,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念360\n\nIoT概念",
-    "slug": "iot概念360"
+    "slug": "iot概念360",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0361",
@@ -7578,7 +7985,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念361\n\nIoT概念",
-    "slug": "iot概念361"
+    "slug": "iot概念361",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0362",
@@ -7599,7 +8007,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念362\n\nIoT概念",
-    "slug": "iot概念362"
+    "slug": "iot概念362",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0363",
@@ -7620,7 +8029,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念363\n\nIoT概念",
-    "slug": "iot概念363"
+    "slug": "iot概念363",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0364",
@@ -7641,7 +8051,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念364\n\nIoT概念",
-    "slug": "iot概念364"
+    "slug": "iot概念364",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0365",
@@ -7662,7 +8073,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念365\n\nIoT概念",
-    "slug": "iot概念365"
+    "slug": "iot概念365",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0366",
@@ -7683,7 +8095,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念366\n\nIoT概念",
-    "slug": "iot概念366"
+    "slug": "iot概念366",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0367",
@@ -7704,7 +8117,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念367\n\nIoT概念",
-    "slug": "iot概念367"
+    "slug": "iot概念367",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0368",
@@ -7725,7 +8139,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念368\n\nIoT概念",
-    "slug": "iot概念368"
+    "slug": "iot概念368",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0369",
@@ -7746,7 +8161,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念369\n\nIoT概念",
-    "slug": "iot概念369"
+    "slug": "iot概念369",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0370",
@@ -7767,7 +8183,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念370\n\nIoT概念",
-    "slug": "iot概念370"
+    "slug": "iot概念370",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0371",
@@ -7788,7 +8205,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念371\n\nIoT概念",
-    "slug": "iot概念371"
+    "slug": "iot概念371",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0372",
@@ -7809,7 +8227,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念372\n\nIoT概念",
-    "slug": "iot概念372"
+    "slug": "iot概念372",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0373",
@@ -7830,7 +8249,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念373\n\nIoT概念",
-    "slug": "iot概念373"
+    "slug": "iot概念373",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0374",
@@ -7851,7 +8271,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念374\n\nIoT概念",
-    "slug": "iot概念374"
+    "slug": "iot概念374",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0375",
@@ -7872,7 +8293,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念375\n\nIoT概念",
-    "slug": "iot概念375"
+    "slug": "iot概念375",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0376",
@@ -7893,7 +8315,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念376\n\nIoT概念",
-    "slug": "iot概念376"
+    "slug": "iot概念376",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0377",
@@ -7914,7 +8337,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念377\n\nIoT概念",
-    "slug": "iot概念377"
+    "slug": "iot概念377",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0378",
@@ -7935,7 +8359,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念378\n\nIoT概念",
-    "slug": "iot概念378"
+    "slug": "iot概念378",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0379",
@@ -7956,7 +8381,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念379\n\nIoT概念",
-    "slug": "iot概念379"
+    "slug": "iot概念379",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0380",
@@ -7977,7 +8403,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念380\n\nIoT概念",
-    "slug": "iot概念380"
+    "slug": "iot概念380",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0381",
@@ -7998,7 +8425,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念381\n\nIoT概念",
-    "slug": "iot概念381"
+    "slug": "iot概念381",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0382",
@@ -8019,7 +8447,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念382\n\nIoT概念",
-    "slug": "iot概念382"
+    "slug": "iot概念382",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0383",
@@ -8040,7 +8469,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念383\n\nIoT概念",
-    "slug": "iot概念383"
+    "slug": "iot概念383",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0384",
@@ -8061,7 +8491,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念384\n\nIoT概念",
-    "slug": "iot概念384"
+    "slug": "iot概念384",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0385",
@@ -8082,7 +8513,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念385\n\nIoT概念",
-    "slug": "iot概念385"
+    "slug": "iot概念385",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0386",
@@ -8103,7 +8535,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念386\n\nIoT概念",
-    "slug": "iot概念386"
+    "slug": "iot概念386",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0387",
@@ -8124,7 +8557,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念387\n\nIoT概念",
-    "slug": "iot概念387"
+    "slug": "iot概念387",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0388",
@@ -8145,7 +8579,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念388\n\nIoT概念",
-    "slug": "iot概念388"
+    "slug": "iot概念388",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0389",
@@ -8166,7 +8601,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念389\n\nIoT概念",
-    "slug": "iot概念389"
+    "slug": "iot概念389",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0390",
@@ -8187,7 +8623,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念390\n\nIoT概念",
-    "slug": "iot概念390"
+    "slug": "iot概念390",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0391",
@@ -8208,7 +8645,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念391\n\nIoT概念",
-    "slug": "iot概念391"
+    "slug": "iot概念391",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0392",
@@ -8229,7 +8667,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念392\n\nIoT概念",
-    "slug": "iot概念392"
+    "slug": "iot概念392",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0393",
@@ -8250,7 +8689,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念393\n\nIoT概念",
-    "slug": "iot概念393"
+    "slug": "iot概念393",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0394",
@@ -8271,7 +8711,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念394\n\nIoT概念",
-    "slug": "iot概念394"
+    "slug": "iot概念394",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0395",
@@ -8292,7 +8733,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念395\n\nIoT概念",
-    "slug": "iot概念395"
+    "slug": "iot概念395",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0396",
@@ -8313,7 +8755,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念396\n\nIoT概念",
-    "slug": "iot概念396"
+    "slug": "iot概念396",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0397",
@@ -8334,7 +8777,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念397\n\nIoT概念",
-    "slug": "iot概念397"
+    "slug": "iot概念397",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0398",
@@ -8355,7 +8799,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念398\n\nIoT概念",
-    "slug": "iot概念398"
+    "slug": "iot概念398",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0399",
@@ -8376,7 +8821,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念399\n\nIoT概念",
-    "slug": "iot概念399"
+    "slug": "iot概念399",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0400",
@@ -8397,7 +8843,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念400\n\nIoT概念",
-    "slug": "iot概念400"
+    "slug": "iot概念400",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0401",
@@ -8418,7 +8865,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念401\n\nIoT概念",
-    "slug": "iot概念401"
+    "slug": "iot概念401",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0402",
@@ -8439,7 +8887,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念402\n\nIoT概念",
-    "slug": "iot概念402"
+    "slug": "iot概念402",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0403",
@@ -8460,7 +8909,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念403\n\nIoT概念",
-    "slug": "iot概念403"
+    "slug": "iot概念403",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0404",
@@ -8481,7 +8931,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念404\n\nIoT概念",
-    "slug": "iot概念404"
+    "slug": "iot概念404",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0405",
@@ -8502,7 +8953,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念405\n\nIoT概念",
-    "slug": "iot概念405"
+    "slug": "iot概念405",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0406",
@@ -8523,7 +8975,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念406\n\nIoT概念",
-    "slug": "iot概念406"
+    "slug": "iot概念406",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0407",
@@ -8544,7 +8997,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念407\n\nIoT概念",
-    "slug": "iot概念407"
+    "slug": "iot概念407",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0408",
@@ -8565,7 +9019,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念408\n\nIoT概念",
-    "slug": "iot概念408"
+    "slug": "iot概念408",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0409",
@@ -8586,7 +9041,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念409\n\nIoT概念",
-    "slug": "iot概念409"
+    "slug": "iot概念409",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0410",
@@ -8607,7 +9063,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念410\n\nIoT概念",
-    "slug": "iot概念410"
+    "slug": "iot概念410",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0411",
@@ -8628,7 +9085,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念411\n\nIoT概念",
-    "slug": "iot概念411"
+    "slug": "iot概念411",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0412",
@@ -8649,7 +9107,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念412\n\nIoT概念",
-    "slug": "iot概念412"
+    "slug": "iot概念412",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0413",
@@ -8670,7 +9129,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念413\n\nIoT概念",
-    "slug": "iot概念413"
+    "slug": "iot概念413",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0414",
@@ -8691,7 +9151,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念414\n\nIoT概念",
-    "slug": "iot概念414"
+    "slug": "iot概念414",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0415",
@@ -8712,7 +9173,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念415\n\nIoT概念",
-    "slug": "iot概念415"
+    "slug": "iot概念415",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0416",
@@ -8733,7 +9195,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念416\n\nIoT概念",
-    "slug": "iot概念416"
+    "slug": "iot概念416",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0417",
@@ -8754,7 +9217,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念417\n\nIoT概念",
-    "slug": "iot概念417"
+    "slug": "iot概念417",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0418",
@@ -8775,7 +9239,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念418\n\nIoT概念",
-    "slug": "iot概念418"
+    "slug": "iot概念418",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0419",
@@ -8796,7 +9261,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念419\n\nIoT概念",
-    "slug": "iot概念419"
+    "slug": "iot概念419",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0420",
@@ -8817,7 +9283,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念420\n\nIoT概念",
-    "slug": "iot概念420"
+    "slug": "iot概念420",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0421",
@@ -8838,7 +9305,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念421\n\nIoT概念",
-    "slug": "iot概念421"
+    "slug": "iot概念421",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0422",
@@ -8859,7 +9327,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念422\n\nIoT概念",
-    "slug": "iot概念422"
+    "slug": "iot概念422",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0423",
@@ -8880,7 +9349,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念423\n\nIoT概念",
-    "slug": "iot概念423"
+    "slug": "iot概念423",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0424",
@@ -8901,7 +9371,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念424\n\nIoT概念",
-    "slug": "iot概念424"
+    "slug": "iot概念424",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0425",
@@ -8922,7 +9393,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念425\n\nIoT概念",
-    "slug": "iot概念425"
+    "slug": "iot概念425",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0426",
@@ -8943,7 +9415,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念426\n\nIoT概念",
-    "slug": "iot概念426"
+    "slug": "iot概念426",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0427",
@@ -8964,7 +9437,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念427\n\nIoT概念",
-    "slug": "iot概念427"
+    "slug": "iot概念427",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0428",
@@ -8985,7 +9459,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念428\n\nIoT概念",
-    "slug": "iot概念428"
+    "slug": "iot概念428",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0429",
@@ -9006,7 +9481,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念429\n\nIoT概念",
-    "slug": "iot概念429"
+    "slug": "iot概念429",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0430",
@@ -9027,7 +9503,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念430\n\nIoT概念",
-    "slug": "iot概念430"
+    "slug": "iot概念430",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0431",
@@ -9048,7 +9525,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念431\n\nIoT概念",
-    "slug": "iot概念431"
+    "slug": "iot概念431",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0432",
@@ -9069,7 +9547,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念432\n\nIoT概念",
-    "slug": "iot概念432"
+    "slug": "iot概念432",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0433",
@@ -9090,7 +9569,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念433\n\nIoT概念",
-    "slug": "iot概念433"
+    "slug": "iot概念433",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0434",
@@ -9111,7 +9591,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念434\n\nIoT概念",
-    "slug": "iot概念434"
+    "slug": "iot概念434",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0435",
@@ -9132,7 +9613,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念435\n\nIoT概念",
-    "slug": "iot概念435"
+    "slug": "iot概念435",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0436",
@@ -9153,7 +9635,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念436\n\nIoT概念",
-    "slug": "iot概念436"
+    "slug": "iot概念436",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0437",
@@ -9174,7 +9657,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念437\n\nIoT概念",
-    "slug": "iot概念437"
+    "slug": "iot概念437",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0438",
@@ -9195,7 +9679,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念438\n\nIoT概念",
-    "slug": "iot概念438"
+    "slug": "iot概念438",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0439",
@@ -9216,7 +9701,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念439\n\nIoT概念",
-    "slug": "iot概念439"
+    "slug": "iot概念439",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0440",
@@ -9237,7 +9723,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念440\n\nIoT概念",
-    "slug": "iot概念440"
+    "slug": "iot概念440",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0441",
@@ -9258,7 +9745,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念441\n\nIoT概念",
-    "slug": "iot概念441"
+    "slug": "iot概念441",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0442",
@@ -9279,7 +9767,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念442\n\nIoT概念",
-    "slug": "iot概念442"
+    "slug": "iot概念442",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0443",
@@ -9300,7 +9789,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念443\n\nIoT概念",
-    "slug": "iot概念443"
+    "slug": "iot概念443",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0444",
@@ -9321,7 +9811,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念444\n\nIoT概念",
-    "slug": "iot概念444"
+    "slug": "iot概念444",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0445",
@@ -9342,7 +9833,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念445\n\nIoT概念",
-    "slug": "iot概念445"
+    "slug": "iot概念445",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0446",
@@ -9363,7 +9855,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念446\n\nIoT概念",
-    "slug": "iot概念446"
+    "slug": "iot概念446",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0447",
@@ -9384,7 +9877,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念447\n\nIoT概念",
-    "slug": "iot概念447"
+    "slug": "iot概念447",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0448",
@@ -9405,7 +9899,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念448\n\nIoT概念",
-    "slug": "iot概念448"
+    "slug": "iot概念448",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0449",
@@ -9426,7 +9921,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念449\n\nIoT概念",
-    "slug": "iot概念449"
+    "slug": "iot概念449",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0450",
@@ -9447,7 +9943,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念450\n\nIoT概念",
-    "slug": "iot概念450"
+    "slug": "iot概念450",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0451",
@@ -9468,7 +9965,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念451\n\nIoT概念",
-    "slug": "iot概念451"
+    "slug": "iot概念451",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0452",
@@ -9489,7 +9987,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念452\n\nIoT概念",
-    "slug": "iot概念452"
+    "slug": "iot概念452",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0453",
@@ -9510,7 +10009,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念453\n\nIoT概念",
-    "slug": "iot概念453"
+    "slug": "iot概念453",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0454",
@@ -9531,7 +10031,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念454\n\nIoT概念",
-    "slug": "iot概念454"
+    "slug": "iot概念454",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0455",
@@ -9552,7 +10053,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念455\n\nIoT概念",
-    "slug": "iot概念455"
+    "slug": "iot概念455",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0456",
@@ -9573,7 +10075,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念456\n\nIoT概念",
-    "slug": "iot概念456"
+    "slug": "iot概念456",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0457",
@@ -9594,7 +10097,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念457\n\nIoT概念",
-    "slug": "iot概念457"
+    "slug": "iot概念457",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0458",
@@ -9615,7 +10119,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念458\n\nIoT概念",
-    "slug": "iot概念458"
+    "slug": "iot概念458",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0459",
@@ -9636,7 +10141,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念459\n\nIoT概念",
-    "slug": "iot概念459"
+    "slug": "iot概念459",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0460",
@@ -9657,7 +10163,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念460\n\nIoT概念",
-    "slug": "iot概念460"
+    "slug": "iot概念460",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0461",
@@ -9678,7 +10185,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念461\n\nIoT概念",
-    "slug": "iot概念461"
+    "slug": "iot概念461",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0462",
@@ -9699,7 +10207,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念462\n\nIoT概念",
-    "slug": "iot概念462"
+    "slug": "iot概念462",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0463",
@@ -9720,7 +10229,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念463\n\nIoT概念",
-    "slug": "iot概念463"
+    "slug": "iot概念463",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0464",
@@ -9741,7 +10251,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念464\n\nIoT概念",
-    "slug": "iot概念464"
+    "slug": "iot概念464",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0465",
@@ -9762,7 +10273,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念465\n\nIoT概念",
-    "slug": "iot概念465"
+    "slug": "iot概念465",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0466",
@@ -9783,7 +10295,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念466\n\nIoT概念",
-    "slug": "iot概念466"
+    "slug": "iot概念466",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0467",
@@ -9804,7 +10317,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念467\n\nIoT概念",
-    "slug": "iot概念467"
+    "slug": "iot概念467",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0468",
@@ -9825,7 +10339,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念468\n\nIoT概念",
-    "slug": "iot概念468"
+    "slug": "iot概念468",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0469",
@@ -9846,7 +10361,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念469\n\nIoT概念",
-    "slug": "iot概念469"
+    "slug": "iot概念469",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0470",
@@ -9867,7 +10383,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念470\n\nIoT概念",
-    "slug": "iot概念470"
+    "slug": "iot概念470",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0471",
@@ -9888,7 +10405,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念471\n\nIoT概念",
-    "slug": "iot概念471"
+    "slug": "iot概念471",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0472",
@@ -9909,7 +10427,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念472\n\nIoT概念",
-    "slug": "iot概念472"
+    "slug": "iot概念472",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0473",
@@ -9930,7 +10449,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念473\n\nIoT概念",
-    "slug": "iot概念473"
+    "slug": "iot概念473",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0474",
@@ -9951,7 +10471,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念474\n\nIoT概念",
-    "slug": "iot概念474"
+    "slug": "iot概念474",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0475",
@@ -9972,7 +10493,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念475\n\nIoT概念",
-    "slug": "iot概念475"
+    "slug": "iot概念475",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0476",
@@ -9993,7 +10515,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念476\n\nIoT概念",
-    "slug": "iot概念476"
+    "slug": "iot概念476",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0477",
@@ -10014,7 +10537,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念477\n\nIoT概念",
-    "slug": "iot概念477"
+    "slug": "iot概念477",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0478",
@@ -10035,7 +10559,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念478\n\nIoT概念",
-    "slug": "iot概念478"
+    "slug": "iot概念478",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0479",
@@ -10056,7 +10581,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念479\n\nIoT概念",
-    "slug": "iot概念479"
+    "slug": "iot概念479",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0480",
@@ -10077,7 +10603,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念480\n\nIoT概念",
-    "slug": "iot概念480"
+    "slug": "iot概念480",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0481",
@@ -10098,7 +10625,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念481\n\nIoT概念",
-    "slug": "iot概念481"
+    "slug": "iot概念481",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0482",
@@ -10119,7 +10647,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念482\n\nIoT概念",
-    "slug": "iot概念482"
+    "slug": "iot概念482",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0483",
@@ -10140,7 +10669,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念483\n\nIoT概念",
-    "slug": "iot概念483"
+    "slug": "iot概念483",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0484",
@@ -10161,7 +10691,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念484\n\nIoT概念",
-    "slug": "iot概念484"
+    "slug": "iot概念484",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0485",
@@ -10182,7 +10713,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念485\n\nIoT概念",
-    "slug": "iot概念485"
+    "slug": "iot概念485",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0486",
@@ -10203,7 +10735,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念486\n\nIoT概念",
-    "slug": "iot概念486"
+    "slug": "iot概念486",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0487",
@@ -10224,7 +10757,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念487\n\nIoT概念",
-    "slug": "iot概念487"
+    "slug": "iot概念487",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0488",
@@ -10245,7 +10779,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念488\n\nIoT概念",
-    "slug": "iot概念488"
+    "slug": "iot概念488",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0489",
@@ -10266,7 +10801,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念489\n\nIoT概念",
-    "slug": "iot概念489"
+    "slug": "iot概念489",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0490",
@@ -10287,7 +10823,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念490\n\nIoT概念",
-    "slug": "iot概念490"
+    "slug": "iot概念490",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0491",
@@ -10308,7 +10845,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念491\n\nIoT概念",
-    "slug": "iot概念491"
+    "slug": "iot概念491",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0492",
@@ -10329,7 +10867,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念492\n\nIoT概念",
-    "slug": "iot概念492"
+    "slug": "iot概念492",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0493",
@@ -10350,7 +10889,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念493\n\nIoT概念",
-    "slug": "iot概念493"
+    "slug": "iot概念493",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0494",
@@ -10371,7 +10911,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念494\n\nIoT概念",
-    "slug": "iot概念494"
+    "slug": "iot概念494",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0495",
@@ -10392,7 +10933,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念495\n\nIoT概念",
-    "slug": "iot概念495"
+    "slug": "iot概念495",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0496",
@@ -10413,7 +10955,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念496\n\nIoT概念",
-    "slug": "iot概念496"
+    "slug": "iot概念496",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0497",
@@ -10434,7 +10977,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念497\n\nIoT概念",
-    "slug": "iot概念497"
+    "slug": "iot概念497",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0498",
@@ -10455,7 +10999,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念498\n\nIoT概念",
-    "slug": "iot概念498"
+    "slug": "iot概念498",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0499",
@@ -10476,7 +11021,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念499\n\nIoT概念",
-    "slug": "iot概念499"
+    "slug": "iot概念499",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0500",
@@ -10497,7 +11043,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念500\n\nIoT概念",
-    "slug": "iot概念500"
+    "slug": "iot概念500",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0501",
@@ -10518,7 +11065,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念501\n\nIoT概念",
-    "slug": "iot概念501"
+    "slug": "iot概念501",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0502",
@@ -10539,7 +11087,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念502\n\nIoT概念",
-    "slug": "iot概念502"
+    "slug": "iot概念502",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0503",
@@ -10560,7 +11109,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念503\n\nIoT概念",
-    "slug": "iot概念503"
+    "slug": "iot概念503",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0504",
@@ -10581,7 +11131,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念504\n\nIoT概念",
-    "slug": "iot概念504"
+    "slug": "iot概念504",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0505",
@@ -10602,7 +11153,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念505\n\nIoT概念",
-    "slug": "iot概念505"
+    "slug": "iot概念505",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0506",
@@ -10623,7 +11175,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念506\n\nIoT概念",
-    "slug": "iot概念506"
+    "slug": "iot概念506",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0507",
@@ -10644,7 +11197,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念507\n\nIoT概念",
-    "slug": "iot概念507"
+    "slug": "iot概念507",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0508",
@@ -10665,7 +11219,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念508\n\nIoT概念",
-    "slug": "iot概念508"
+    "slug": "iot概念508",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0509",
@@ -10686,7 +11241,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念509\n\nIoT概念",
-    "slug": "iot概念509"
+    "slug": "iot概念509",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0510",
@@ -10707,7 +11263,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念510\n\nIoT概念",
-    "slug": "iot概念510"
+    "slug": "iot概念510",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0511",
@@ -10728,7 +11285,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念511\n\nIoT概念",
-    "slug": "iot概念511"
+    "slug": "iot概念511",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0512",
@@ -10749,7 +11307,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念512\n\nIoT概念",
-    "slug": "iot概念512"
+    "slug": "iot概念512",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0513",
@@ -10770,7 +11329,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念513\n\nIoT概念",
-    "slug": "iot概念513"
+    "slug": "iot概念513",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0514",
@@ -10791,7 +11351,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念514\n\nIoT概念",
-    "slug": "iot概念514"
+    "slug": "iot概念514",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0515",
@@ -10812,7 +11373,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念515\n\nIoT概念",
-    "slug": "iot概念515"
+    "slug": "iot概念515",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0516",
@@ -10833,7 +11395,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念516\n\nIoT概念",
-    "slug": "iot概念516"
+    "slug": "iot概念516",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0517",
@@ -10854,7 +11417,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念517\n\nIoT概念",
-    "slug": "iot概念517"
+    "slug": "iot概念517",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0518",
@@ -10875,7 +11439,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念518\n\nIoT概念",
-    "slug": "iot概念518"
+    "slug": "iot概念518",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0519",
@@ -10896,7 +11461,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念519\n\nIoT概念",
-    "slug": "iot概念519"
+    "slug": "iot概念519",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0520",
@@ -10917,7 +11483,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念520\n\nIoT概念",
-    "slug": "iot概念520"
+    "slug": "iot概念520",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0521",
@@ -10938,7 +11505,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念521\n\nIoT概念",
-    "slug": "iot概念521"
+    "slug": "iot概念521",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0522",
@@ -10959,7 +11527,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念522\n\nIoT概念",
-    "slug": "iot概念522"
+    "slug": "iot概念522",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0523",
@@ -10980,7 +11549,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念523\n\nIoT概念",
-    "slug": "iot概念523"
+    "slug": "iot概念523",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0524",
@@ -11001,7 +11571,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念524\n\nIoT概念",
-    "slug": "iot概念524"
+    "slug": "iot概念524",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0525",
@@ -11022,7 +11593,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念525\n\nIoT概念",
-    "slug": "iot概念525"
+    "slug": "iot概念525",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0526",
@@ -11043,7 +11615,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念526\n\nIoT概念",
-    "slug": "iot概念526"
+    "slug": "iot概念526",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0527",
@@ -11064,7 +11637,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念527\n\nIoT概念",
-    "slug": "iot概念527"
+    "slug": "iot概念527",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0528",
@@ -11085,7 +11659,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念528\n\nIoT概念",
-    "slug": "iot概念528"
+    "slug": "iot概念528",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0529",
@@ -11106,7 +11681,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念529\n\nIoT概念",
-    "slug": "iot概念529"
+    "slug": "iot概念529",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0530",
@@ -11127,7 +11703,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念530\n\nIoT概念",
-    "slug": "iot概念530"
+    "slug": "iot概念530",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0531",
@@ -11148,7 +11725,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念531\n\nIoT概念",
-    "slug": "iot概念531"
+    "slug": "iot概念531",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0532",
@@ -11169,7 +11747,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念532\n\nIoT概念",
-    "slug": "iot概念532"
+    "slug": "iot概念532",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0533",
@@ -11190,7 +11769,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念533\n\nIoT概念",
-    "slug": "iot概念533"
+    "slug": "iot概念533",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0534",
@@ -11211,7 +11791,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念534\n\nIoT概念",
-    "slug": "iot概念534"
+    "slug": "iot概念534",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0535",
@@ -11232,7 +11813,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念535\n\nIoT概念",
-    "slug": "iot概念535"
+    "slug": "iot概念535",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0536",
@@ -11253,7 +11835,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念536\n\nIoT概念",
-    "slug": "iot概念536"
+    "slug": "iot概念536",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0537",
@@ -11274,7 +11857,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念537\n\nIoT概念",
-    "slug": "iot概念537"
+    "slug": "iot概念537",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0538",
@@ -11295,7 +11879,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念538\n\nIoT概念",
-    "slug": "iot概念538"
+    "slug": "iot概念538",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0539",
@@ -11316,7 +11901,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念539\n\nIoT概念",
-    "slug": "iot概念539"
+    "slug": "iot概念539",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0540",
@@ -11337,7 +11923,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念540\n\nIoT概念",
-    "slug": "iot概念540"
+    "slug": "iot概念540",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0541",
@@ -11358,7 +11945,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念541\n\nIoT概念",
-    "slug": "iot概念541"
+    "slug": "iot概念541",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0542",
@@ -11379,7 +11967,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念542\n\nIoT概念",
-    "slug": "iot概念542"
+    "slug": "iot概念542",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0543",
@@ -11400,7 +11989,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念543\n\nIoT概念",
-    "slug": "iot概念543"
+    "slug": "iot概念543",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0544",
@@ -11421,7 +12011,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念544\n\nIoT概念",
-    "slug": "iot概念544"
+    "slug": "iot概念544",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0545",
@@ -11442,7 +12033,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念545\n\nIoT概念",
-    "slug": "iot概念545"
+    "slug": "iot概念545",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0546",
@@ -11463,7 +12055,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念546\n\nIoT概念",
-    "slug": "iot概念546"
+    "slug": "iot概念546",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0547",
@@ -11484,7 +12077,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念547\n\nIoT概念",
-    "slug": "iot概念547"
+    "slug": "iot概念547",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0548",
@@ -11505,7 +12099,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念548\n\nIoT概念",
-    "slug": "iot概念548"
+    "slug": "iot概念548",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0549",
@@ -11526,7 +12121,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念549\n\nIoT概念",
-    "slug": "iot概念549"
+    "slug": "iot概念549",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0550",
@@ -11547,7 +12143,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念550\n\nIoT概念",
-    "slug": "iot概念550"
+    "slug": "iot概念550",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0551",
@@ -11568,7 +12165,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念551\n\nIoT概念",
-    "slug": "iot概念551"
+    "slug": "iot概念551",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0552",
@@ -11589,7 +12187,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念552\n\nIoT概念",
-    "slug": "iot概念552"
+    "slug": "iot概念552",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0553",
@@ -11610,7 +12209,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念553\n\nIoT概念",
-    "slug": "iot概念553"
+    "slug": "iot概念553",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0554",
@@ -11631,7 +12231,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念554\n\nIoT概念",
-    "slug": "iot概念554"
+    "slug": "iot概念554",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0555",
@@ -11652,7 +12253,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念555\n\nIoT概念",
-    "slug": "iot概念555"
+    "slug": "iot概念555",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0556",
@@ -11673,7 +12275,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念556\n\nIoT概念",
-    "slug": "iot概念556"
+    "slug": "iot概念556",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0557",
@@ -11694,7 +12297,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念557\n\nIoT概念",
-    "slug": "iot概念557"
+    "slug": "iot概念557",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0558",
@@ -11715,7 +12319,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念558\n\nIoT概念",
-    "slug": "iot概念558"
+    "slug": "iot概念558",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0559",
@@ -11736,7 +12341,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念559\n\nIoT概念",
-    "slug": "iot概念559"
+    "slug": "iot概念559",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0560",
@@ -11757,7 +12363,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念560\n\nIoT概念",
-    "slug": "iot概念560"
+    "slug": "iot概念560",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0561",
@@ -11778,7 +12385,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念561\n\nIoT概念",
-    "slug": "iot概念561"
+    "slug": "iot概念561",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0562",
@@ -11799,7 +12407,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念562\n\nIoT概念",
-    "slug": "iot概念562"
+    "slug": "iot概念562",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0563",
@@ -11820,7 +12429,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念563\n\nIoT概念",
-    "slug": "iot概念563"
+    "slug": "iot概念563",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0564",
@@ -11841,7 +12451,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念564\n\nIoT概念",
-    "slug": "iot概念564"
+    "slug": "iot概念564",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0565",
@@ -11862,7 +12473,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念565\n\nIoT概念",
-    "slug": "iot概念565"
+    "slug": "iot概念565",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0566",
@@ -11883,7 +12495,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念566\n\nIoT概念",
-    "slug": "iot概念566"
+    "slug": "iot概念566",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0567",
@@ -11904,7 +12517,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念567\n\nIoT概念",
-    "slug": "iot概念567"
+    "slug": "iot概念567",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0568",
@@ -11925,7 +12539,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念568\n\nIoT概念",
-    "slug": "iot概念568"
+    "slug": "iot概念568",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0569",
@@ -11946,7 +12561,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念569\n\nIoT概念",
-    "slug": "iot概念569"
+    "slug": "iot概念569",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0570",
@@ -11967,7 +12583,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念570\n\nIoT概念",
-    "slug": "iot概念570"
+    "slug": "iot概念570",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0571",
@@ -11988,7 +12605,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念571\n\nIoT概念",
-    "slug": "iot概念571"
+    "slug": "iot概念571",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0572",
@@ -12009,7 +12627,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念572\n\nIoT概念",
-    "slug": "iot概念572"
+    "slug": "iot概念572",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0573",
@@ -12030,7 +12649,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念573\n\nIoT概念",
-    "slug": "iot概念573"
+    "slug": "iot概念573",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0574",
@@ -12051,7 +12671,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念574\n\nIoT概念",
-    "slug": "iot概念574"
+    "slug": "iot概念574",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0575",
@@ -12072,7 +12693,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念575\n\nIoT概念",
-    "slug": "iot概念575"
+    "slug": "iot概念575",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0576",
@@ -12093,7 +12715,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念576\n\nIoT概念",
-    "slug": "iot概念576"
+    "slug": "iot概念576",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0577",
@@ -12114,7 +12737,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念577\n\nIoT概念",
-    "slug": "iot概念577"
+    "slug": "iot概念577",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0578",
@@ -12135,7 +12759,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念578\n\nIoT概念",
-    "slug": "iot概念578"
+    "slug": "iot概念578",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0579",
@@ -12156,7 +12781,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念579\n\nIoT概念",
-    "slug": "iot概念579"
+    "slug": "iot概念579",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0580",
@@ -12177,7 +12803,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念580\n\nIoT概念",
-    "slug": "iot概念580"
+    "slug": "iot概念580",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0581",
@@ -12198,7 +12825,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念581\n\nIoT概念",
-    "slug": "iot概念581"
+    "slug": "iot概念581",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0582",
@@ -12219,7 +12847,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念582\n\nIoT概念",
-    "slug": "iot概念582"
+    "slug": "iot概念582",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0583",
@@ -12240,7 +12869,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念583\n\nIoT概念",
-    "slug": "iot概念583"
+    "slug": "iot概念583",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0584",
@@ -12261,7 +12891,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念584\n\nIoT概念",
-    "slug": "iot概念584"
+    "slug": "iot概念584",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0585",
@@ -12282,7 +12913,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念585\n\nIoT概念",
-    "slug": "iot概念585"
+    "slug": "iot概念585",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0586",
@@ -12303,7 +12935,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念586\n\nIoT概念",
-    "slug": "iot概念586"
+    "slug": "iot概念586",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0587",
@@ -12324,7 +12957,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念587\n\nIoT概念",
-    "slug": "iot概念587"
+    "slug": "iot概念587",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0588",
@@ -12345,7 +12979,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念588\n\nIoT概念",
-    "slug": "iot概念588"
+    "slug": "iot概念588",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0589",
@@ -12366,7 +13001,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念589\n\nIoT概念",
-    "slug": "iot概念589"
+    "slug": "iot概念589",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0590",
@@ -12387,7 +13023,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念590\n\nIoT概念",
-    "slug": "iot概念590"
+    "slug": "iot概念590",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0591",
@@ -12408,7 +13045,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念591\n\nIoT概念",
-    "slug": "iot概念591"
+    "slug": "iot概念591",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0592",
@@ -12429,7 +13067,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念592\n\nIoT概念",
-    "slug": "iot概念592"
+    "slug": "iot概念592",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0593",
@@ -12450,7 +13089,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念593\n\nIoT概念",
-    "slug": "iot概念593"
+    "slug": "iot概念593",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0594",
@@ -12471,7 +13111,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念594\n\nIoT概念",
-    "slug": "iot概念594"
+    "slug": "iot概念594",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0595",
@@ -12492,7 +13133,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念595\n\nIoT概念",
-    "slug": "iot概念595"
+    "slug": "iot概念595",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0596",
@@ -12513,7 +13155,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念596\n\nIoT概念",
-    "slug": "iot概念596"
+    "slug": "iot概念596",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0597",
@@ -12534,7 +13177,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念597\n\nIoT概念",
-    "slug": "iot概念597"
+    "slug": "iot概念597",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0598",
@@ -12555,7 +13199,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念598\n\nIoT概念",
-    "slug": "iot概念598"
+    "slug": "iot概念598",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0599",
@@ -12576,7 +13221,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念599\n\nIoT概念",
-    "slug": "iot概念599"
+    "slug": "iot概念599",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0600",
@@ -12597,7 +13243,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念600\n\nIoT概念",
-    "slug": "iot概念600"
+    "slug": "iot概念600",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0601",
@@ -12618,7 +13265,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念601\n\nIoT概念",
-    "slug": "iot概念601"
+    "slug": "iot概念601",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0602",
@@ -12639,7 +13287,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念602\n\nIoT概念",
-    "slug": "iot概念602"
+    "slug": "iot概念602",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0603",
@@ -12660,7 +13309,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念603\n\nIoT概念",
-    "slug": "iot概念603"
+    "slug": "iot概念603",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0604",
@@ -12681,7 +13331,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念604\n\nIoT概念",
-    "slug": "iot概念604"
+    "slug": "iot概念604",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0605",
@@ -12702,7 +13353,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念605\n\nIoT概念",
-    "slug": "iot概念605"
+    "slug": "iot概念605",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0606",
@@ -12723,7 +13375,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念606\n\nIoT概念",
-    "slug": "iot概念606"
+    "slug": "iot概念606",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0607",
@@ -12744,7 +13397,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念607\n\nIoT概念",
-    "slug": "iot概念607"
+    "slug": "iot概念607",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0608",
@@ -12765,7 +13419,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念608\n\nIoT概念",
-    "slug": "iot概念608"
+    "slug": "iot概念608",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0609",
@@ -12786,7 +13441,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念609\n\nIoT概念",
-    "slug": "iot概念609"
+    "slug": "iot概念609",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0610",
@@ -12807,7 +13463,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念610\n\nIoT概念",
-    "slug": "iot概念610"
+    "slug": "iot概念610",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0611",
@@ -12828,7 +13485,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念611\n\nIoT概念",
-    "slug": "iot概念611"
+    "slug": "iot概念611",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0612",
@@ -12849,7 +13507,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念612\n\nIoT概念",
-    "slug": "iot概念612"
+    "slug": "iot概念612",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0613",
@@ -12870,7 +13529,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念613\n\nIoT概念",
-    "slug": "iot概念613"
+    "slug": "iot概念613",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0614",
@@ -12891,7 +13551,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念614\n\nIoT概念",
-    "slug": "iot概念614"
+    "slug": "iot概念614",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0615",
@@ -12912,7 +13573,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念615\n\nIoT概念",
-    "slug": "iot概念615"
+    "slug": "iot概念615",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0616",
@@ -12933,7 +13595,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念616\n\nIoT概念",
-    "slug": "iot概念616"
+    "slug": "iot概念616",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0617",
@@ -12954,7 +13617,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念617\n\nIoT概念",
-    "slug": "iot概念617"
+    "slug": "iot概念617",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0618",
@@ -12975,7 +13639,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念618\n\nIoT概念",
-    "slug": "iot概念618"
+    "slug": "iot概念618",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0619",
@@ -12996,7 +13661,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念619\n\nIoT概念",
-    "slug": "iot概念619"
+    "slug": "iot概念619",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0620",
@@ -13017,7 +13683,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念620\n\nIoT概念",
-    "slug": "iot概念620"
+    "slug": "iot概念620",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0621",
@@ -13038,7 +13705,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念621\n\nIoT概念",
-    "slug": "iot概念621"
+    "slug": "iot概念621",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0622",
@@ -13059,7 +13727,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念622\n\nIoT概念",
-    "slug": "iot概念622"
+    "slug": "iot概念622",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0623",
@@ -13080,7 +13749,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念623\n\nIoT概念",
-    "slug": "iot概念623"
+    "slug": "iot概念623",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0624",
@@ -13101,7 +13771,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念624\n\nIoT概念",
-    "slug": "iot概念624"
+    "slug": "iot概念624",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0625",
@@ -13122,7 +13793,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念625\n\nIoT概念",
-    "slug": "iot概念625"
+    "slug": "iot概念625",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0626",
@@ -13143,7 +13815,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念626\n\nIoT概念",
-    "slug": "iot概念626"
+    "slug": "iot概念626",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0627",
@@ -13164,7 +13837,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念627\n\nIoT概念",
-    "slug": "iot概念627"
+    "slug": "iot概念627",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0628",
@@ -13185,7 +13859,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念628\n\nIoT概念",
-    "slug": "iot概念628"
+    "slug": "iot概念628",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0629",
@@ -13206,7 +13881,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念629\n\nIoT概念",
-    "slug": "iot概念629"
+    "slug": "iot概念629",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0630",
@@ -13227,7 +13903,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念630\n\nIoT概念",
-    "slug": "iot概念630"
+    "slug": "iot概念630",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0631",
@@ -13248,7 +13925,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念631\n\nIoT概念",
-    "slug": "iot概念631"
+    "slug": "iot概念631",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0632",
@@ -13269,7 +13947,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念632\n\nIoT概念",
-    "slug": "iot概念632"
+    "slug": "iot概念632",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0633",
@@ -13290,7 +13969,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念633\n\nIoT概念",
-    "slug": "iot概念633"
+    "slug": "iot概念633",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0634",
@@ -13311,7 +13991,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念634\n\nIoT概念",
-    "slug": "iot概念634"
+    "slug": "iot概念634",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0635",
@@ -13332,7 +14013,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念635\n\nIoT概念",
-    "slug": "iot概念635"
+    "slug": "iot概念635",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0636",
@@ -13353,7 +14035,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念636\n\nIoT概念",
-    "slug": "iot概念636"
+    "slug": "iot概念636",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0637",
@@ -13374,7 +14057,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念637\n\nIoT概念",
-    "slug": "iot概念637"
+    "slug": "iot概念637",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0638",
@@ -13395,7 +14079,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念638\n\nIoT概念",
-    "slug": "iot概念638"
+    "slug": "iot概念638",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0639",
@@ -13416,7 +14101,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念639\n\nIoT概念",
-    "slug": "iot概念639"
+    "slug": "iot概念639",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0640",
@@ -13437,7 +14123,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念640\n\nIoT概念",
-    "slug": "iot概念640"
+    "slug": "iot概念640",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0641",
@@ -13458,7 +14145,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念641\n\nIoT概念",
-    "slug": "iot概念641"
+    "slug": "iot概念641",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0642",
@@ -13479,7 +14167,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念642\n\nIoT概念",
-    "slug": "iot概念642"
+    "slug": "iot概念642",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0643",
@@ -13500,7 +14189,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念643\n\nIoT概念",
-    "slug": "iot概念643"
+    "slug": "iot概念643",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0644",
@@ -13521,7 +14211,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念644\n\nIoT概念",
-    "slug": "iot概念644"
+    "slug": "iot概念644",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0645",
@@ -13542,7 +14233,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念645\n\nIoT概念",
-    "slug": "iot概念645"
+    "slug": "iot概念645",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0646",
@@ -13563,7 +14255,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念646\n\nIoT概念",
-    "slug": "iot概念646"
+    "slug": "iot概念646",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0647",
@@ -13584,7 +14277,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念647\n\nIoT概念",
-    "slug": "iot概念647"
+    "slug": "iot概念647",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0648",
@@ -13605,7 +14299,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念648\n\nIoT概念",
-    "slug": "iot概念648"
+    "slug": "iot概念648",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0649",
@@ -13626,7 +14321,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念649\n\nIoT概念",
-    "slug": "iot概念649"
+    "slug": "iot概念649",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0650",
@@ -13647,7 +14343,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念650\n\nIoT概念",
-    "slug": "iot概念650"
+    "slug": "iot概念650",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0651",
@@ -13668,7 +14365,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念651\n\nIoT概念",
-    "slug": "iot概念651"
+    "slug": "iot概念651",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0652",
@@ -13689,7 +14387,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念652\n\nIoT概念",
-    "slug": "iot概念652"
+    "slug": "iot概念652",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0653",
@@ -13710,7 +14409,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念653\n\nIoT概念",
-    "slug": "iot概念653"
+    "slug": "iot概念653",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0654",
@@ -13731,7 +14431,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念654\n\nIoT概念",
-    "slug": "iot概念654"
+    "slug": "iot概念654",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0655",
@@ -13752,7 +14453,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念655\n\nIoT概念",
-    "slug": "iot概念655"
+    "slug": "iot概念655",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0656",
@@ -13773,7 +14475,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念656\n\nIoT概念",
-    "slug": "iot概念656"
+    "slug": "iot概念656",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0657",
@@ -13794,7 +14497,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念657\n\nIoT概念",
-    "slug": "iot概念657"
+    "slug": "iot概念657",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0658",
@@ -13815,7 +14519,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念658\n\nIoT概念",
-    "slug": "iot概念658"
+    "slug": "iot概念658",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0659",
@@ -13836,7 +14541,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念659\n\nIoT概念",
-    "slug": "iot概念659"
+    "slug": "iot概念659",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0660",
@@ -13857,7 +14563,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念660\n\nIoT概念",
-    "slug": "iot概念660"
+    "slug": "iot概念660",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0661",
@@ -13878,7 +14585,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念661\n\nIoT概念",
-    "slug": "iot概念661"
+    "slug": "iot概念661",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0662",
@@ -13899,7 +14607,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念662\n\nIoT概念",
-    "slug": "iot概念662"
+    "slug": "iot概念662",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0663",
@@ -13920,7 +14629,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念663\n\nIoT概念",
-    "slug": "iot概念663"
+    "slug": "iot概念663",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0664",
@@ -13941,7 +14651,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念664\n\nIoT概念",
-    "slug": "iot概念664"
+    "slug": "iot概念664",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0665",
@@ -13962,7 +14673,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念665\n\nIoT概念",
-    "slug": "iot概念665"
+    "slug": "iot概念665",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0666",
@@ -13983,7 +14695,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念666\n\nIoT概念",
-    "slug": "iot概念666"
+    "slug": "iot概念666",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0667",
@@ -14004,7 +14717,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念667\n\nIoT概念",
-    "slug": "iot概念667"
+    "slug": "iot概念667",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0668",
@@ -14025,7 +14739,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念668\n\nIoT概念",
-    "slug": "iot概念668"
+    "slug": "iot概念668",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0669",
@@ -14046,7 +14761,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念669\n\nIoT概念",
-    "slug": "iot概念669"
+    "slug": "iot概念669",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0670",
@@ -14067,7 +14783,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念670\n\nIoT概念",
-    "slug": "iot概念670"
+    "slug": "iot概念670",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0671",
@@ -14088,7 +14805,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念671\n\nIoT概念",
-    "slug": "iot概念671"
+    "slug": "iot概念671",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0672",
@@ -14109,7 +14827,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念672\n\nIoT概念",
-    "slug": "iot概念672"
+    "slug": "iot概念672",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0673",
@@ -14130,7 +14849,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念673\n\nIoT概念",
-    "slug": "iot概念673"
+    "slug": "iot概念673",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0674",
@@ -14151,7 +14871,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念674\n\nIoT概念",
-    "slug": "iot概念674"
+    "slug": "iot概念674",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0675",
@@ -14172,7 +14893,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念675\n\nIoT概念",
-    "slug": "iot概念675"
+    "slug": "iot概念675",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0676",
@@ -14193,7 +14915,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念676\n\nIoT概念",
-    "slug": "iot概念676"
+    "slug": "iot概念676",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0677",
@@ -14214,7 +14937,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念677\n\nIoT概念",
-    "slug": "iot概念677"
+    "slug": "iot概念677",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0678",
@@ -14235,7 +14959,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念678\n\nIoT概念",
-    "slug": "iot概念678"
+    "slug": "iot概念678",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0679",
@@ -14256,7 +14981,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念679\n\nIoT概念",
-    "slug": "iot概念679"
+    "slug": "iot概念679",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0680",
@@ -14277,7 +15003,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念680\n\nIoT概念",
-    "slug": "iot概念680"
+    "slug": "iot概念680",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0681",
@@ -14298,7 +15025,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念681\n\nIoT概念",
-    "slug": "iot概念681"
+    "slug": "iot概念681",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0682",
@@ -14319,7 +15047,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念682\n\nIoT概念",
-    "slug": "iot概念682"
+    "slug": "iot概念682",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0683",
@@ -14340,7 +15069,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念683\n\nIoT概念",
-    "slug": "iot概念683"
+    "slug": "iot概念683",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0684",
@@ -14361,7 +15091,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念684\n\nIoT概念",
-    "slug": "iot概念684"
+    "slug": "iot概念684",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0685",
@@ -14382,7 +15113,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念685\n\nIoT概念",
-    "slug": "iot概念685"
+    "slug": "iot概念685",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0686",
@@ -14403,7 +15135,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念686\n\nIoT概念",
-    "slug": "iot概念686"
+    "slug": "iot概念686",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0687",
@@ -14424,7 +15157,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念687\n\nIoT概念",
-    "slug": "iot概念687"
+    "slug": "iot概念687",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0688",
@@ -14445,7 +15179,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念688\n\nIoT概念",
-    "slug": "iot概念688"
+    "slug": "iot概念688",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0689",
@@ -14466,7 +15201,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念689\n\nIoT概念",
-    "slug": "iot概念689"
+    "slug": "iot概念689",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0690",
@@ -14487,7 +15223,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念690\n\nIoT概念",
-    "slug": "iot概念690"
+    "slug": "iot概念690",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0691",
@@ -14508,7 +15245,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念691\n\nIoT概念",
-    "slug": "iot概念691"
+    "slug": "iot概念691",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0692",
@@ -14529,7 +15267,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念692\n\nIoT概念",
-    "slug": "iot概念692"
+    "slug": "iot概念692",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0693",
@@ -14550,7 +15289,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念693\n\nIoT概念",
-    "slug": "iot概念693"
+    "slug": "iot概念693",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0694",
@@ -14571,7 +15311,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念694\n\nIoT概念",
-    "slug": "iot概念694"
+    "slug": "iot概念694",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0695",
@@ -14592,7 +15333,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念695\n\nIoT概念",
-    "slug": "iot概念695"
+    "slug": "iot概念695",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0696",
@@ -14613,7 +15355,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念696\n\nIoT概念",
-    "slug": "iot概念696"
+    "slug": "iot概念696",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0697",
@@ -14634,7 +15377,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念697\n\nIoT概念",
-    "slug": "iot概念697"
+    "slug": "iot概念697",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0698",
@@ -14655,7 +15399,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念698\n\nIoT概念",
-    "slug": "iot概念698"
+    "slug": "iot概念698",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0699",
@@ -14676,7 +15421,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念699\n\nIoT概念",
-    "slug": "iot概念699"
+    "slug": "iot概念699",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0700",
@@ -14697,7 +15443,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念700\n\nIoT概念",
-    "slug": "iot概念700"
+    "slug": "iot概念700",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0701",
@@ -14718,7 +15465,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念701\n\nIoT概念",
-    "slug": "iot概念701"
+    "slug": "iot概念701",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0702",
@@ -14739,7 +15487,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念702\n\nIoT概念",
-    "slug": "iot概念702"
+    "slug": "iot概念702",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0703",
@@ -14760,7 +15509,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念703\n\nIoT概念",
-    "slug": "iot概念703"
+    "slug": "iot概念703",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0704",
@@ -14781,7 +15531,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念704\n\nIoT概念",
-    "slug": "iot概念704"
+    "slug": "iot概念704",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0705",
@@ -14802,7 +15553,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念705\n\nIoT概念",
-    "slug": "iot概念705"
+    "slug": "iot概念705",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0706",
@@ -14823,7 +15575,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念706\n\nIoT概念",
-    "slug": "iot概念706"
+    "slug": "iot概念706",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0707",
@@ -14844,7 +15597,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念707\n\nIoT概念",
-    "slug": "iot概念707"
+    "slug": "iot概念707",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0708",
@@ -14865,7 +15619,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念708\n\nIoT概念",
-    "slug": "iot概念708"
+    "slug": "iot概念708",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0709",
@@ -14886,7 +15641,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念709\n\nIoT概念",
-    "slug": "iot概念709"
+    "slug": "iot概念709",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0710",
@@ -14907,7 +15663,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念710\n\nIoT概念",
-    "slug": "iot概念710"
+    "slug": "iot概念710",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0711",
@@ -14928,7 +15685,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念711\n\nIoT概念",
-    "slug": "iot概念711"
+    "slug": "iot概念711",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0712",
@@ -14949,7 +15707,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念712\n\nIoT概念",
-    "slug": "iot概念712"
+    "slug": "iot概念712",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0713",
@@ -14970,7 +15729,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念713\n\nIoT概念",
-    "slug": "iot概念713"
+    "slug": "iot概念713",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0714",
@@ -14991,7 +15751,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念714\n\nIoT概念",
-    "slug": "iot概念714"
+    "slug": "iot概念714",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0715",
@@ -15012,7 +15773,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念715\n\nIoT概念",
-    "slug": "iot概念715"
+    "slug": "iot概念715",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0716",
@@ -15033,7 +15795,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念716\n\nIoT概念",
-    "slug": "iot概念716"
+    "slug": "iot概念716",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0717",
@@ -15054,7 +15817,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念717\n\nIoT概念",
-    "slug": "iot概念717"
+    "slug": "iot概念717",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0718",
@@ -15075,7 +15839,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念718\n\nIoT概念",
-    "slug": "iot概念718"
+    "slug": "iot概念718",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0719",
@@ -15096,7 +15861,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念719\n\nIoT概念",
-    "slug": "iot概念719"
+    "slug": "iot概念719",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0720",
@@ -15117,7 +15883,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念720\n\nIoT概念",
-    "slug": "iot概念720"
+    "slug": "iot概念720",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0721",
@@ -15138,7 +15905,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念721\n\nIoT概念",
-    "slug": "iot概念721"
+    "slug": "iot概念721",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0722",
@@ -15159,7 +15927,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念722\n\nIoT概念",
-    "slug": "iot概念722"
+    "slug": "iot概念722",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0723",
@@ -15180,7 +15949,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念723\n\nIoT概念",
-    "slug": "iot概念723"
+    "slug": "iot概念723",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0724",
@@ -15201,7 +15971,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念724\n\nIoT概念",
-    "slug": "iot概念724"
+    "slug": "iot概念724",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0725",
@@ -15222,7 +15993,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念725\n\nIoT概念",
-    "slug": "iot概念725"
+    "slug": "iot概念725",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0726",
@@ -15243,7 +16015,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念726\n\nIoT概念",
-    "slug": "iot概念726"
+    "slug": "iot概念726",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0727",
@@ -15264,7 +16037,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念727\n\nIoT概念",
-    "slug": "iot概念727"
+    "slug": "iot概念727",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0728",
@@ -15285,7 +16059,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念728\n\nIoT概念",
-    "slug": "iot概念728"
+    "slug": "iot概念728",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0729",
@@ -15306,7 +16081,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念729\n\nIoT概念",
-    "slug": "iot概念729"
+    "slug": "iot概念729",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0730",
@@ -15327,7 +16103,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念730\n\nIoT概念",
-    "slug": "iot概念730"
+    "slug": "iot概念730",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0731",
@@ -15348,7 +16125,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念731\n\nIoT概念",
-    "slug": "iot概念731"
+    "slug": "iot概念731",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0732",
@@ -15369,7 +16147,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念732\n\nIoT概念",
-    "slug": "iot概念732"
+    "slug": "iot概念732",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0733",
@@ -15390,7 +16169,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念733\n\nIoT概念",
-    "slug": "iot概念733"
+    "slug": "iot概念733",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0734",
@@ -15411,7 +16191,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念734\n\nIoT概念",
-    "slug": "iot概念734"
+    "slug": "iot概念734",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0735",
@@ -15432,7 +16213,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT概念735\n\nIoT概念",
-    "slug": "iot概念735"
+    "slug": "iot概念735",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0736",
@@ -15453,7 +16235,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深736\n\nIoT深入",
-    "slug": "iot深736"
+    "slug": "iot深736",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0737",
@@ -15474,7 +16257,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深737\n\nIoT深入",
-    "slug": "iot深737"
+    "slug": "iot深737",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0738",
@@ -15495,7 +16279,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深738\n\nIoT深入",
-    "slug": "iot深738"
+    "slug": "iot深738",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0739",
@@ -15516,7 +16301,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深739\n\nIoT深入",
-    "slug": "iot深739"
+    "slug": "iot深739",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0740",
@@ -15537,7 +16323,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深740\n\nIoT深入",
-    "slug": "iot深740"
+    "slug": "iot深740",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0741",
@@ -15558,7 +16345,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深741\n\nIoT深入",
-    "slug": "iot深741"
+    "slug": "iot深741",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0742",
@@ -15579,7 +16367,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深742\n\nIoT深入",
-    "slug": "iot深742"
+    "slug": "iot深742",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0743",
@@ -15600,7 +16389,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深743\n\nIoT深入",
-    "slug": "iot深743"
+    "slug": "iot深743",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0744",
@@ -15621,7 +16411,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深744\n\nIoT深入",
-    "slug": "iot深744"
+    "slug": "iot深744",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0745",
@@ -15642,7 +16433,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深745\n\nIoT深入",
-    "slug": "iot深745"
+    "slug": "iot深745",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0746",
@@ -15663,7 +16455,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深746\n\nIoT深入",
-    "slug": "iot深746"
+    "slug": "iot深746",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0747",
@@ -15684,7 +16477,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深747\n\nIoT深入",
-    "slug": "iot深747"
+    "slug": "iot深747",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0748",
@@ -15705,7 +16499,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深748\n\nIoT深入",
-    "slug": "iot深748"
+    "slug": "iot深748",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0749",
@@ -15726,7 +16521,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深749\n\nIoT深入",
-    "slug": "iot深749"
+    "slug": "iot深749",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0750",
@@ -15747,7 +16543,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深750\n\nIoT深入",
-    "slug": "iot深750"
+    "slug": "iot深750",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0751",
@@ -15768,7 +16565,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深751\n\nIoT深入",
-    "slug": "iot深751"
+    "slug": "iot深751",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0752",
@@ -15789,7 +16587,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深752\n\nIoT深入",
-    "slug": "iot深752"
+    "slug": "iot深752",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0753",
@@ -15810,7 +16609,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深753\n\nIoT深入",
-    "slug": "iot深753"
+    "slug": "iot深753",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0754",
@@ -15831,7 +16631,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深754\n\nIoT深入",
-    "slug": "iot深754"
+    "slug": "iot深754",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0755",
@@ -15852,7 +16653,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深755\n\nIoT深入",
-    "slug": "iot深755"
+    "slug": "iot深755",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0756",
@@ -15873,7 +16675,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深756\n\nIoT深入",
-    "slug": "iot深756"
+    "slug": "iot深756",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0757",
@@ -15894,7 +16697,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深757\n\nIoT深入",
-    "slug": "iot深757"
+    "slug": "iot深757",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0758",
@@ -15915,7 +16719,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深758\n\nIoT深入",
-    "slug": "iot深758"
+    "slug": "iot深758",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0759",
@@ -15936,7 +16741,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深759\n\nIoT深入",
-    "slug": "iot深759"
+    "slug": "iot深759",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0760",
@@ -15957,7 +16763,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深760\n\nIoT深入",
-    "slug": "iot深760"
+    "slug": "iot深760",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0761",
@@ -15978,7 +16785,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深761\n\nIoT深入",
-    "slug": "iot深761"
+    "slug": "iot深761",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0762",
@@ -15999,7 +16807,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深762\n\nIoT深入",
-    "slug": "iot深762"
+    "slug": "iot深762",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0763",
@@ -16020,7 +16829,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深763\n\nIoT深入",
-    "slug": "iot深763"
+    "slug": "iot深763",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0764",
@@ -16041,7 +16851,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深764\n\nIoT深入",
-    "slug": "iot深764"
+    "slug": "iot深764",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0765",
@@ -16062,7 +16873,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深765\n\nIoT深入",
-    "slug": "iot深765"
+    "slug": "iot深765",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0766",
@@ -16083,7 +16895,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深766\n\nIoT深入",
-    "slug": "iot深766"
+    "slug": "iot深766",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0767",
@@ -16104,7 +16917,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深767\n\nIoT深入",
-    "slug": "iot深767"
+    "slug": "iot深767",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0768",
@@ -16125,7 +16939,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深768\n\nIoT深入",
-    "slug": "iot深768"
+    "slug": "iot深768",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0769",
@@ -16146,7 +16961,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深769\n\nIoT深入",
-    "slug": "iot深769"
+    "slug": "iot深769",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0770",
@@ -16167,7 +16983,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深770\n\nIoT深入",
-    "slug": "iot深770"
+    "slug": "iot深770",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0771",
@@ -16188,7 +17005,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深771\n\nIoT深入",
-    "slug": "iot深771"
+    "slug": "iot深771",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0772",
@@ -16209,7 +17027,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深772\n\nIoT深入",
-    "slug": "iot深772"
+    "slug": "iot深772",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0773",
@@ -16230,7 +17049,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深773\n\nIoT深入",
-    "slug": "iot深773"
+    "slug": "iot深773",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0774",
@@ -16251,7 +17071,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深774\n\nIoT深入",
-    "slug": "iot深774"
+    "slug": "iot深774",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0775",
@@ -16272,7 +17093,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深775\n\nIoT深入",
-    "slug": "iot深775"
+    "slug": "iot深775",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0776",
@@ -16293,7 +17115,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深776\n\nIoT深入",
-    "slug": "iot深776"
+    "slug": "iot深776",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0777",
@@ -16314,7 +17137,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深777\n\nIoT深入",
-    "slug": "iot深777"
+    "slug": "iot深777",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0778",
@@ -16335,7 +17159,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深778\n\nIoT深入",
-    "slug": "iot深778"
+    "slug": "iot深778",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0779",
@@ -16356,7 +17181,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深779\n\nIoT深入",
-    "slug": "iot深779"
+    "slug": "iot深779",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0780",
@@ -16377,7 +17203,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深780\n\nIoT深入",
-    "slug": "iot深780"
+    "slug": "iot深780",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0781",
@@ -16398,7 +17225,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深781\n\nIoT深入",
-    "slug": "iot深781"
+    "slug": "iot深781",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0782",
@@ -16419,7 +17247,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深782\n\nIoT深入",
-    "slug": "iot深782"
+    "slug": "iot深782",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0783",
@@ -16440,7 +17269,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深783\n\nIoT深入",
-    "slug": "iot深783"
+    "slug": "iot深783",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0784",
@@ -16461,7 +17291,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深784\n\nIoT深入",
-    "slug": "iot深784"
+    "slug": "iot深784",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0785",
@@ -16482,7 +17313,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深785\n\nIoT深入",
-    "slug": "iot深785"
+    "slug": "iot深785",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0786",
@@ -16503,7 +17335,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深786\n\nIoT深入",
-    "slug": "iot深786"
+    "slug": "iot深786",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0787",
@@ -16524,7 +17357,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深787\n\nIoT深入",
-    "slug": "iot深787"
+    "slug": "iot深787",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0788",
@@ -16545,7 +17379,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深788\n\nIoT深入",
-    "slug": "iot深788"
+    "slug": "iot深788",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0789",
@@ -16566,7 +17401,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深789\n\nIoT深入",
-    "slug": "iot深789"
+    "slug": "iot深789",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0790",
@@ -16587,7 +17423,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深790\n\nIoT深入",
-    "slug": "iot深790"
+    "slug": "iot深790",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0791",
@@ -16608,7 +17445,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深791\n\nIoT深入",
-    "slug": "iot深791"
+    "slug": "iot深791",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0792",
@@ -16629,7 +17467,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深792\n\nIoT深入",
-    "slug": "iot深792"
+    "slug": "iot深792",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0793",
@@ -16650,7 +17489,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深793\n\nIoT深入",
-    "slug": "iot深793"
+    "slug": "iot深793",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0794",
@@ -16671,7 +17511,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深794\n\nIoT深入",
-    "slug": "iot深794"
+    "slug": "iot深794",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0795",
@@ -16692,7 +17533,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深795\n\nIoT深入",
-    "slug": "iot深795"
+    "slug": "iot深795",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0796",
@@ -16713,7 +17555,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深796\n\nIoT深入",
-    "slug": "iot深796"
+    "slug": "iot深796",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0797",
@@ -16734,7 +17577,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深797\n\nIoT深入",
-    "slug": "iot深797"
+    "slug": "iot深797",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0798",
@@ -16755,7 +17599,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深798\n\nIoT深入",
-    "slug": "iot深798"
+    "slug": "iot深798",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0799",
@@ -16776,7 +17621,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深799\n\nIoT深入",
-    "slug": "iot深799"
+    "slug": "iot深799",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0800",
@@ -16797,7 +17643,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深800\n\nIoT深入",
-    "slug": "iot深800"
+    "slug": "iot深800",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0801",
@@ -16818,7 +17665,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深801\n\nIoT深入",
-    "slug": "iot深801"
+    "slug": "iot深801",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0802",
@@ -16839,7 +17687,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深802\n\nIoT深入",
-    "slug": "iot深802"
+    "slug": "iot深802",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0803",
@@ -16860,7 +17709,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深803\n\nIoT深入",
-    "slug": "iot深803"
+    "slug": "iot深803",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0804",
@@ -16881,7 +17731,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深804\n\nIoT深入",
-    "slug": "iot深804"
+    "slug": "iot深804",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0805",
@@ -16902,7 +17753,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深805\n\nIoT深入",
-    "slug": "iot深805"
+    "slug": "iot深805",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0806",
@@ -16923,7 +17775,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深806\n\nIoT深入",
-    "slug": "iot深806"
+    "slug": "iot深806",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0807",
@@ -16944,7 +17797,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深807\n\nIoT深入",
-    "slug": "iot深807"
+    "slug": "iot深807",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0808",
@@ -16965,7 +17819,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深808\n\nIoT深入",
-    "slug": "iot深808"
+    "slug": "iot深808",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0809",
@@ -16986,7 +17841,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深809\n\nIoT深入",
-    "slug": "iot深809"
+    "slug": "iot深809",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0810",
@@ -17007,7 +17863,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深810\n\nIoT深入",
-    "slug": "iot深810"
+    "slug": "iot深810",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0811",
@@ -17028,7 +17885,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深811\n\nIoT深入",
-    "slug": "iot深811"
+    "slug": "iot深811",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0812",
@@ -17049,7 +17907,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深812\n\nIoT深入",
-    "slug": "iot深812"
+    "slug": "iot深812",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0813",
@@ -17070,7 +17929,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深813\n\nIoT深入",
-    "slug": "iot深813"
+    "slug": "iot深813",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0814",
@@ -17091,7 +17951,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深814\n\nIoT深入",
-    "slug": "iot深814"
+    "slug": "iot深814",
+    "editorialStatus": "draft"
   },
   {
     "id": "io-kp-0815",
@@ -17112,6 +17973,7 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IoT深815\n\nIoT深入",
-    "slug": "iot深815"
+    "slug": "iot深815",
+    "editorialStatus": "draft"
   }
 ]

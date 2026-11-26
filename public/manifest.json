@@ -1,6 +1,7 @@
 {
-  "short_name": "OpenSkill Module",
-  "name": "OpenSkill Galaxy — 学习自测模块",
+  "short_name": "嵌入式C与物联网基础",
+  "name": "OpenSkill Galaxy — 嵌入式C与物联网基础",
+  "description": "面向电子信息自动化计算机和物联网学习者的嵌入式CMCGPIOPWMUART中断I2CSPIADCRTOSMQTT与综合项目训练。",
   "icons": [
     {
       "src": "favicon.svg",
@@ -8,9 +9,10 @@
       "sizes": "any"
     }
   ],
-  "start_url": ".",
-  "background_color": "#fbfbfd",
-  "theme_color": "#4f46e5",
+  "start_url": "/module-embedded-iot/",
+  "scope": "/module-embedded-iot/",
+  "background_color": "#f4f5fa",
+  "theme_color": "#3039c9",
   "display": "standalone",
   "orientation": "portrait"
 }

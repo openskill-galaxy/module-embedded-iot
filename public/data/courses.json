@@ -1,71 +1,77 @@
 [
   {
     "id": "mod-embedded-iot-c-1",
-    "title": "嵌入式C与物联网基础 架构原理与初始化",
+    "title": "寄存器访问与位操作 / 串口与同步总线",
     "slug": "course-1",
-    "summary": "深度探索 嵌入式C与物联网基础 的设计理念、运行架构以及初始化配置引导。",
+    "summary": "例题研习覆盖嵌入式C、volatile、编译器优化、位操作、GPIO、UART、串口通信、SPI。",
     "order": 1,
     "difficulty": "easy",
-    "estimatedHours": 64,
+    "estimatedHours": 0.3,
     "lessons": [
       "mod-embedded-iot-l-1",
       "mod-embedded-iot-l-2"
     ],
     "tags": [
-      "嵌入式",
-      "物联网",
-      "单片机",
-      "C语言",
-      "STM32",
-      "传感器",
-      "RTOS",
-      "MQTT"
+      "嵌入式C",
+      "volatile",
+      "编译器优化",
+      "位操作",
+      "GPIO",
+      "UART",
+      "串口通信",
+      "SPI",
+      "I2C",
+      "总线对比"
     ]
   },
   {
     "id": "mod-embedded-iot-c-2",
-    "title": "嵌入式C与物联网基础 核心机制与开发实战",
+    "title": "ADC 采样与定时器输出 / 中断服务与并发访问",
     "slug": "course-2",
-    "summary": "掌握 嵌入式C与物联网基础 的核心组件、API 接口调用以及本地开发调试。",
+    "summary": "例题研习覆盖ADC、模数转换、PWM、定时器、中断、ISR、实时性、并发。",
     "order": 2,
     "difficulty": "easy",
-    "estimatedHours": 64,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-embedded-iot-l-3",
       "mod-embedded-iot-l-4"
     ],
     "tags": [
-      "嵌入式",
-      "物联网",
-      "单片机",
-      "C语言",
-      "STM32",
-      "传感器",
-      "RTOS",
-      "MQTT"
+      "ADC",
+      "模数转换",
+      "PWM",
+      "定时器",
+      "中断",
+      "ISR",
+      "实时性",
+      "并发",
+      "环形缓冲区"
     ]
   },
   {
     "id": "mod-embedded-iot-c-3",
-    "title": "嵌入式C与物联网基础 高级优化与生产部署",
+    "title": "实时任务调度与互斥 / 发布订阅与设备节能",
     "slug": "course-3",
-    "summary": "学习如何进行系统性能监控调优、高可用集群部署与数据存储。",
+    "summary": "例题研习覆盖RTOS、FreeRTOS、任务调度、互斥量、优先级反转、MQTT、物联网协议、QoS。",
     "order": 3,
     "difficulty": "easy",
-    "estimatedHours": 64,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-embedded-iot-l-5",
       "mod-embedded-iot-l-6"
     ],
     "tags": [
-      "嵌入式",
-      "物联网",
-      "单片机",
-      "C语言",
-      "STM32",
-      "传感器",
       "RTOS",
-      "MQTT"
+      "FreeRTOS",
+      "任务调度",
+      "互斥量",
+      "优先级反转",
+      "MQTT",
+      "物联网协议",
+      "QoS",
+      "低功耗",
+      "物联网",
+      "电源管理"
     ]
   }
 ]
